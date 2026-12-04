@@ -44,17 +44,31 @@ export default async function AttractionPage({ params }: Props) {
   const map = mapLink(place);
   const nearby = `/${locale}/nearby`;
   const url = siteConfig.baseUrl + nearby + '/' + slug;
-  const areaPlaces = places.filter((entry) => entry.area === place.area);
-  const currentIndex = areaPlaces.indexOf(place);
-  const related = [...areaPlaces.slice(currentIndex + 1), ...areaPlaces.slice(0, currentIndex)].slice(0, 3);
-  const answers = [area.travel, text.tip, text.photo, price, related.map((entry) => entry.text[locale].name).join(' · ')];
+  const related = place.related.flatMap((relatedSlug) => {
+    const entry = places.find((candidate) => candidate.slug === relatedSlug);
+    return entry ? [entry] : [];
+  });
+  const next = related[0];
+  const arrival = labels.streetAccess(place.address);
+  const faqs = [
+    ...labels.questions.map((question, index) => ({
+      question,
+      answer: [arrival, text.tip, text.photo, price, related.map((entry) => entry.text[locale].name).join(' · ')][index],
+    })),
+    { question: labels.accessQuestion, answer: text.route },
+  ];
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'TouristAttraction', '@id': siteConfig.baseUrl + '/es/nearby/' + slug + '#place',
         url, name: text.name, alternateName: place.mapQuery, description: text.intro,
-        image: siteConfig.baseUrl + place.image, hasMap: map,
+        image: [place.image, ...place.additionalPhotos.map((photo) => photo.image)]
+          .map((image) => siteConfig.baseUrl + image),
+        hasMap: map,
+        ...(place.geo && { geo: {
+          '@type': 'GeoCoordinates', latitude: place.geo[0], longitude: place.geo[1],
+        } }),
         address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'La Habana', addressCountry: 'CU' },
       },
       {
@@ -88,13 +102,27 @@ export default async function AttractionPage({ params }: Props) {
         </header>
         <div className="section-padding">
           <div className="mx-auto max-w-5xl space-y-9">
+            <Section title={labels.aboutPlace(text.name)}>
+              <div className="space-y-3 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:p-6">
+                {place.operator && <p className="font-medium">{labels.managedBy(place.operator)}</p>}
+                {place.heritage && <p>
+                  {labels.heritageCare}{' '}
+                  <a href="https://whc.unesco.org/en/list/204/bestpractice/" target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">UNESCO</a>
+                </p>}
+                {place.jurisdiction && <p>{labels.jurisdiction(place.jurisdiction)}</p>}
+                <p>{text.history}</p>
+              </div>
+            </Section>
             <Section title={labels.visit}><p>{text.tip}</p></Section>
             <Section title={labels.about}><p>{text.highlight}</p></Section>
             <Section title={labels.info}>
               <dl className="grid gap-4 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:grid-cols-2">
                 <div><dt className="font-semibold">{labels.address}</dt><dd>{place.address}, La Habana, Cuba</dd></div>
                 <div><dt className="font-semibold">{labels.access}</dt><dd>{access}</dd></div>
-                {place.operator && <div><dt className="font-semibold">{labels.operator}</dt><dd>{place.operator}</dd></div>}
+                <div><dt className="font-semibold">{labels.location}</dt><dd>
+                  <a href={map} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{place.mapQuery}</a>
+                  {place.geo && <span className="block tabular-nums">{place.geo.join(', ')}</span>}
+                </dd></div>
               </dl>
             </Section>
             <div id="hours" className="scroll-mt-24"><Section title={labels.hours}>
@@ -104,6 +132,7 @@ export default async function AttractionPage({ params }: Props) {
             </Section></div>
             <Section title={labels.price}><p>{price}</p></Section>
             <Section title={labels.transport}>
+              <p>{arrival}</p>
               <p>{area.travel}</p>
               <a href={directionsLink(place)} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.directions}</a>
             </Section>
@@ -111,7 +140,11 @@ export default async function AttractionPage({ params }: Props) {
               <ol className="list-decimal space-y-2 pl-6">
                 <li><a href={map} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{place.address}</a></li>
                 <li>{text.route}</li>
-                {related[0] && <li><a className="underline text-[var(--accent)]" href={nearby + '/' + related[0].slug}>{related[0].text[locale].name}</a></li>}
+                {next && <li>
+                  <a className="underline text-[var(--accent)]" href={nearby + '/' + next.slug}>{next.text[locale].name}</a>
+                  {' · '}
+                  <a className="underline text-[var(--accent)]" href={directionsLink(next, place)} target="_blank" rel="noreferrer">{labels.walk}</a>
+                </li>}
               </ol>
             </Section>
             <Section title={labels.photo}>
@@ -119,6 +152,16 @@ export default async function AttractionPage({ params }: Props) {
               {place.archivePhoto && <p className="text-sm text-[var(--text-secondary)]">{labels.archive}</p>}
               <a href={place.credit} target="_blank" rel="noreferrer" className="text-sm underline text-[var(--accent)]">{labels.credit}</a>
             </Section>
+            {place.additionalPhotos.length > 0 && <Section title={labels.photoGallery}>
+              {place.additionalPhotos.map((photo) => (
+                <figure key={photo.image}>
+                  <img src={photo.image} alt={text.name} loading="lazy" className="w-full max-w-3xl rounded-xl" />
+                  <figcaption className="mt-2">
+                    <a href={photo.credit} target="_blank" rel="noreferrer" className="text-sm underline text-[var(--accent)]">{labels.credit}</a>
+                  </figcaption>
+                </figure>
+              ))}
+            </Section>}
             <Section title={labels.stay}><p>{area.stay}</p></Section>
             <div id="reviews" className="scroll-mt-24">
               <Section title={labels.reviews}>
@@ -126,10 +169,10 @@ export default async function AttractionPage({ params }: Props) {
               </Section>
             </div>
             <Section title={labels.faq}>
-              {labels.questions.map((question, index) => (
+              {faqs.map(({ question, answer }) => (
                 <details key={question} className="rounded-lg border border-[var(--border-color)] bg-[var(--card-bg)] p-4">
                   <summary className="cursor-pointer font-semibold">{question}</summary>
-                  <p className="mt-2">{answers[index]}</p>
+                  <p className="mt-2">{answer}</p>
                 </details>
               ))}
             </Section>

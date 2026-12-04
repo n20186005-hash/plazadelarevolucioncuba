@@ -7,15 +7,23 @@ import { copy } from './copy';
 export const places = facts;
 export type Place = (typeof places)[number];
 
-export function mapLink(place: Place) {
-  return 'https://www.google.com/maps/search/?api=1&query=' +
-    encodeURIComponent(place.mapQuery + ', La Habana, Cuba');
+function mapAddress(place: Place) {
+  return [place.mapQuery, place.address, 'La Habana, Cuba'].join(', ');
 }
 
-export function directionsLink(place: Place) {
-  return 'https://www.google.com/maps/dir/?api=1&origin=' +
-    encodeURIComponent('Plaza de la Revolución, La Habana, Cuba') +
-    '&destination=' + encodeURIComponent(place.mapQuery + ', La Habana, Cuba');
+export function mapLink(place: Place) {
+  const query = new URLSearchParams({ api: '1', query: mapAddress(place) });
+  return 'https://www.google.com/maps/search/?' + query.toString();
+}
+
+export function directionsLink(place: Place, from?: Place) {
+  const query = new URLSearchParams({
+    api: '1',
+    origin: from ? mapAddress(from) : 'Plaza de la Revolución, La Habana, Cuba',
+    destination: mapAddress(place),
+  });
+  if (from) query.set('travelmode', 'walking');
+  return 'https://www.google.com/maps/dir/?' + query.toString();
 }
 
 export function nearbyMetadata(locale: Locale, place?: Place): Metadata {

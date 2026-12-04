@@ -61,7 +61,10 @@ const expectedUrls = locales.length * (5 + places.length);
 check('sitemap URL count', (sm.match(/<loc>/g) || []).length === expectedUrls, `expected ${expectedUrls}`);
 check('unique attraction slugs', new Set(places.map(({ slug }) => slug)).size === places.length);
 check('unique attraction map queries', new Set(places.map(({ mapQuery }) => mapQuery)).size === places.length);
-check('all attraction images exported', places.every(({ image }) => existsSync(join(out, image))));
+check('all attraction images exported', places.every(({ image, additionalPhotos }) =>
+  [image, ...additionalPhotos.map((photo) => photo.image)].every((path) => existsSync(join(out, path)))));
+check('each attraction has a management or jurisdiction entry', places.every((place) =>
+  place.operator || place.heritage || place.jurisdiction));
 for (const locale of locales) {
   const home = readFileSync(join(out, `${locale}.html`), 'utf8');
   const index = readFileSync(join(out, locale, 'nearby.html'), 'utf8');
@@ -76,8 +79,10 @@ for (const locale of locales) {
       !detail.includes(`rel="canonical" href="${baseUrl}${path}"`) ||
       !detail.includes(`src="${image}"`) ||
       !detail.includes(text[locale].name.replaceAll('&', '&amp;')) ||
+      !detail.includes(text[locale].history.replaceAll('&', '&amp;').replaceAll("'", '&#x27;')) ||
+      !detail.includes('travelmode=walking') ||
       !detail.includes('https://www.google.com/maps/search/') ||
-      (detail.match(/<summary\b/g) || []).length !== 5 ||
+      (detail.match(/<summary\b/g) || []).length !== 6 ||
       !locales.every((language) => detail.includes(`${baseUrl}/${language}/nearby/${slug}`));
   });
   check(`${locale} attraction routes, links, images, FAQ and metadata`, invalid.length === 0, invalid.map(({ slug }) => slug).join(', '));
