@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://plazadelarevolucioncuba.com/sitemap.xml
+Sitemap: https://www.plazadelarevolucioncuba.com/sitemap.xml

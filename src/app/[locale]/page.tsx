@@ -17,6 +17,8 @@ import FaqSection from '@/components/FaqSection';
 import SourcesSection from '@/components/SourcesSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
+import { copy } from '@/nearby/copy';
+import type { Locale } from '@/i18n/routing';
 import { siteConfig } from '@/config';
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -179,6 +181,13 @@ export default async function HomePage({
         <FacilitiesSection />
         <Gallery />
         <Reviews />
+        <section className="section-padding bg-[var(--bg-secondary)]">
+          <div className="mx-auto max-w-5xl">
+            <h2 className="text-3xl font-semibold mb-3">{copy[locale as Locale].nearby}</h2>
+            <p className="mb-4 text-[var(--text-secondary)]">{copy[locale as Locale].description}</p>
+            <a href={`/${locale}/nearby`} className="underline text-[var(--accent)]">{copy[locale as Locale].title}</a>
+          </div>
+        </section>
         <FaqSection />
         <SourcesSection />
         <MapEmbed />

@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { places } from '@/nearby';
 import { siteConfig } from '@/config';
 
 export const dynamic = 'force-static';
@@ -13,22 +14,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/cookie-settings', freq: 'monthly', priority: 0.5 },
   ];
 
-  const languageMap = Object.fromEntries(
-    locales.map((l) => [l, `${baseUrl}/${l}`])
-  ) as Record<string, string>;
-  languageMap['x-default'] = `${baseUrl}/${siteConfig.defaultLocale}`;
+  routes.push({ route: '/nearby', freq: 'weekly', priority: 0.9 });
+  for (const place of places) {
+    routes.push({ route: '/nearby/' + place.slug, freq: 'monthly', priority: 0.8 });
+  }
 
   const entries: MetadataRoute.Sitemap = [];
 
   for (const locale of locales) {
     for (const { route, freq, priority } of routes) {
+      const languages = Object.fromEntries(
+        locales.map((language) => [language, `${baseUrl}/${language}${route}`])
+      );
+      languages['x-default'] = `${baseUrl}/${siteConfig.defaultLocale}${route}`;
       entries.push({
         url: `${baseUrl}/${locale}${route}`,
-        lastModified: new Date(siteConfig.lastUpdated),
+        ...(route.startsWith('/nearby') ? {} : { lastModified: new Date(siteConfig.lastUpdated) }),
         changeFrequency: freq,
         priority,
         alternates: {
-          languages: languageMap,
+          languages,
         },
       });
     }

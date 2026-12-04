@@ -1,0 +1,1408 @@
+[
+  {
+    "slug": "colon-cemetery",
+    "mapQuery": "Necrópolis Cristóbal Colón",
+    "address": "Calle 12 y Zapata",
+    "area": "vedado",
+    "access": "venue",
+    "operator": "",
+    "image": "/nearby-photos/colon-cemetery.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Entradadelcementeriodeclb6.jpg",
+    "text": {
+      "zh": {
+        "name": "哥伦布公墓",
+        "intro": "从石雕、墓园轴线和家族陵墓认识哈瓦那十九世纪的城市史。",
+        "tip": "从正门开始，将这里作为建筑与雕塑参观，经过祭扫的人群时放轻脚步。",
+        "highlight": "门楼的大拱与沿主轴排列的纪念性陵墓构成鲜明的空间层次。",
+        "route": "穿过正门沿中央大道走，先看两旁陵墓的石刻，再到中央礼拜堂。",
+        "photo": "在门外人行道取门楼正面，保持车道畅通。"
+      },
+      "en": {
+        "name": "Colón Cemetery",
+        "intro": "Follow the stone carving, axes and family mausoleums of a nineteenth-century Havana cemetery.",
+        "tip": "Start at the main gate and treat this as an architecture visit. Give people visiting graves room and quiet.",
+        "highlight": "The large entrance arch introduces the sequence of monumental tombs along the central avenue.",
+        "route": "Walk from the main gate up the central avenue, looking at carvings on either side before reaching the chapel.",
+        "photo": "Frame the entrance from the pavement and leave the roadway clear."
+      },
+      "es": {
+        "name": "Necrópolis de Colón",
+        "intro": "Descubre la escultura funeraria, los ejes y los panteones familiares de un cementerio habanero del siglo XIX.",
+        "tip": "Empieza en la entrada principal y deja espacio y silencio a quienes visitan las tumbas.",
+        "highlight": "El gran arco de entrada abre la perspectiva de los panteones monumentales de la avenida central.",
+        "route": "Sigue la avenida central, mira los relieves a ambos lados y llega hasta la capilla.",
+        "photo": "Encuadra la portada desde la acera y deja libre la calzada."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "university-of-havana",
+    "mapQuery": "Universidad de La Habana",
+    "address": "Calle L y San Lázaro",
+    "area": "vedado",
+    "access": "facade",
+    "operator": "Universidad de La Habana",
+    "image": "/nearby-photos/university-of-havana.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Universidad_de_La_Habana.jpg",
+    "text": {
+      "zh": {
+        "name": "哈瓦那大学",
+        "intro": "从圣拉萨罗街看大台阶和高踞上方的母校雕像。",
+        "tip": "把台阶安排在去 23 街之前，校园活动期间留意入口指示。",
+        "highlight": "长阶、青铜雕像与上方柱廊构成层叠的校园入口。",
+        "route": "从 L 街街口看完整轴线，再沿台阶边缘靠近雕像。",
+        "photo": "站在台阶脚下取低角度，让阶梯引向雕像和柱廊。"
+      },
+      "en": {
+        "name": "University of Havana",
+        "intro": "Look up from San Lázaro at the broad staircase and the Alma Mater statue above it.",
+        "tip": "See the steps before heading toward Calle 23 and follow campus signs during university events.",
+        "highlight": "The long staircase, bronze sculpture and colonnade form a layered entrance to the campus.",
+        "route": "Look down the axis from Calle L and then approach the statue along the side of the steps.",
+        "photo": "Shoot upward from the foot of the steps to lead the eye from the stairs to the statue and columns."
+      },
+      "es": {
+        "name": "Universidad de La Habana",
+        "intro": "Mira desde San Lázaro la gran escalinata y la estatua del Alma Mater.",
+        "tip": "Pasa por la escalinata antes de ir a la calle 23 y sigue las indicaciones del campus durante los actos.",
+        "highlight": "La escalera, la escultura de bronce y la columnata forman una entrada en varios niveles.",
+        "route": "Mira el eje desde la calle L y acércate a la estatua por un lado de la escalera.",
+        "photo": "Fotografía desde el pie de la escalinata para guiar la mirada hacia la estatua y las columnas."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "quinta-de-los-molinos",
+    "mapQuery": "Quinta de los Molinos",
+    "address": "Avenida Salvador Allende (Carlos III) y Avenida de Infanta",
+    "area": "vedado",
+    "access": "venue",
+    "operator": "La Quinta SURL · Oficina del Historiador de la Ciudad de La Habana",
+    "image": "/nearby-photos/quinta-de-los-molinos.jpg",
+    "credit": "https://www.cubania.com/quint-de-los-molinos-jardin-botanique-de-la-havane.html",
+    "text": {
+      "zh": {
+        "name": "磨坊庄园",
+        "intro": "在萨尔瓦多·阿连德大道边走进有历史建筑和老树的园地。",
+        "tip": "把庭园和市区街景分开安排，抵达后先到入口查看当天开放区域。",
+        "highlight": "这片历史园地保存了热带植被和旧庄园的格局，树下光线与大道反差明显。",
+        "route": "从大道入口进园，循指示走林荫小径，再回到历史建筑一带。",
+        "photo": "在步道边取树冠与建筑同框，留出小径供人通行。"
+      },
+      "en": {
+        "name": "Quinta de los Molinos",
+        "intro": "Visit a historic garden of mature trees and old buildings off Avenida Salvador Allende.",
+        "tip": "Give the garden its own stop and check which areas are open on arrival.",
+        "highlight": "Tropical plants and old estate buildings sit in shade just off a busy avenue.",
+        "route": "Enter from the avenue and follow the signed paths under the trees before returning to the historic buildings.",
+        "photo": "Frame the canopy and buildings from the path edge and keep the walkway clear."
+      },
+      "es": {
+        "name": "Quinta de los Molinos",
+        "intro": "Visita un jardín histórico con árboles maduros y edificios antiguos junto a la avenida Salvador Allende.",
+        "tip": "Dedica una parada al jardín y consulta los espacios abiertos al llegar.",
+        "highlight": "La vegetación tropical y las edificaciones de la finca dan sombra a pocos pasos de una avenida transitada.",
+        "route": "Entra desde la avenida, recorre los senderos señalizados y vuelve hacia los edificios históricos.",
+        "photo": "Encuadra las copas y la arquitectura desde el borde del sendero y deja paso libre."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "jose-marti-memorial",
+    "mapQuery": "Memorial José Martí",
+    "address": "Avenida Paseo y Avenida Independencia",
+    "area": "vedado",
+    "access": "venue",
+    "operator": "Memorial José Martí",
+    "image": "/nearby-photos/jose-marti-memorial.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Jose_Marti_memorial_%283214220586%29.jpg",
+    "text": {
+      "zh": {
+        "name": "何塞·马蒂纪念馆",
+        "intro": "从广场南侧走近大理石雕像和星形纪念塔。",
+        "tip": "想看室内展览或登塔时，先去游客入口了解当天开放的部分。",
+        "highlight": "纪念馆、马蒂坐像和塔分布在同一建筑轴线上，适合从广场一路看到基座。",
+        "route": "从广场望向塔身，再走到雕像前，按现场动线寻找纪念馆入口。",
+        "photo": "从广场南端把坐像和高塔放在同一竖幅。"
+      },
+      "en": {
+        "name": "José Martí Memorial",
+        "intro": "Approach the marble figure and star-shaped tower from the south side of the square.",
+        "tip": "Check at the visitor entrance if you want to see the exhibitions or go up the tower.",
+        "highlight": "The museum, seated Martí and tower share an axis best appreciated as you approach from the square.",
+        "route": "Sight the tower from the square, approach the sculpture, then follow visitor signs to the museum entrance.",
+        "photo": "Use a vertical frame from the south end of the square to fit the figure and tower together."
+      },
+      "es": {
+        "name": "Memorial José Martí",
+        "intro": "Acércate a la figura de mármol y a la torre de planta estrellada desde el lado sur de la plaza.",
+        "tip": "Consulta en el acceso de visitantes si quieres recorrer las salas o subir a la torre.",
+        "highlight": "El museo, la escultura sedente y la torre comparten un eje que se aprecia al acercarse desde la plaza.",
+        "route": "Mira primero la torre, acércate a la estatua y sigue la señalización hasta la entrada del museo.",
+        "photo": "Desde el extremo sur de la plaza, usa un encuadre vertical para unir estatua y torre."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "john-lennon-park",
+    "mapQuery": "Parque John Lennon",
+    "address": "Calle 17 y Calle 6",
+    "area": "vedado",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/john-lennon-park.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:John_Lennon_Statue_in_Cuba.png",
+    "text": {
+      "zh": {
+        "name": "约翰·列侬公园",
+        "intro": "在维达多住宅街之间找那张有列侬铜像的长椅。",
+        "tip": "把这里留作散步中的休息站，从 17 街与 6 街交口进入。",
+        "highlight": "铜像坐在长椅一端，脚边铭文呼应《Imagine》，近看比穿过公园更有意思。",
+        "route": "沿园路找到长椅，读过地面文字，再绕回公园对角的街口。",
+        "photo": "侧拍整张长椅，把花园背景和铜像留在同一画面。"
+      },
+      "en": {
+        "name": "John Lennon Park",
+        "intro": "Find the bench with Lennon’s bronze figure among the residential streets of Vedado.",
+        "tip": "Use this as a short walking break and enter from Calle 17 and Calle 6.",
+        "highlight": "The sculpture sits at one end of the bench. The inscription at its feet echoes Imagine.",
+        "route": "Follow the path to the bench, read the inscription and leave at the opposite street corner.",
+        "photo": "Photograph the bench from the side with the garden behind it."
+      },
+      "es": {
+        "name": "Parque John Lennon",
+        "intro": "Busca el banco con el bronce de Lennon entre las calles residenciales del Vedado.",
+        "tip": "Haz una pausa en tu paseo y entra por la calle 17 esquina a 6.",
+        "highlight": "La figura ocupa un extremo del banco y la inscripción a sus pies recuerda Imagine.",
+        "route": "Sigue el sendero hasta el banco, lee la inscripción y vuelve a la calle por la esquina opuesta.",
+        "photo": "Fotografía el banco de lado con el jardín al fondo."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "coppelia",
+    "mapQuery": "Heladería Coppelia",
+    "address": "Calle 23 y Calle L",
+    "area": "vedado",
+    "access": "business",
+    "operator": "Heladería Coppelia",
+    "image": "/nearby-photos/coppelia.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Coppelia1.jpeg",
+    "text": {
+      "zh": {
+        "name": "科佩利亚冰淇淋店",
+        "intro": "23 街转角的圆形冰淇淋馆也是维达多的现代建筑地标。",
+        "tip": "先看当天的队伍和口味，把这一站留在大学与海滨之间。",
+        "highlight": "低矮的圆盘形屋顶伸向绿荫，走一圈能看到亭体和庭园如何相接。",
+        "route": "从 23 街转角绕到入口，按现场指引排队，离开后沿 L 街走向亚拉影院。",
+        "photo": "用树干作前景，把屋顶的圆弧留在画面中。"
+      },
+      "en": {
+        "name": "Coppelia Ice Cream Parlour",
+        "intro": "The circular ice cream pavilion at Calle 23 is also a Vedado modernist landmark.",
+        "tip": "Look at the day’s queue and flavours before committing. Stop here between the university and the waterfront.",
+        "highlight": "The low disc-shaped roof extends into the shade, and a walk around the grounds shows how the pavilion meets the garden.",
+        "route": "Round the Calle 23 corner, follow the queue at the entrance and continue along Calle L toward Cine Yara.",
+        "photo": "Use a tree trunk to frame the sweeping curve of the roof."
+      },
+      "es": {
+        "name": "Heladería Coppelia",
+        "intro": "El pabellón circular de la heladería en la calle 23 es un referente moderno del Vedado.",
+        "tip": "Mira la cola y los sabores del día. Haz esta parada entre la universidad y el litoral.",
+        "highlight": "La cubierta baja en forma de disco se prolonga hacia la sombra y deja ver la relación entre pabellón y jardín.",
+        "route": "Rodea la esquina de 23, sigue la cola señalizada y continúa por L hacia el cine Yara.",
+        "photo": "Usa un tronco en primer plano para encuadrar la curva de la cubierta."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "cine-yara",
+    "mapQuery": "Cine Yara",
+    "address": "Calle 23 y Calle L",
+    "area": "vedado",
+    "access": "event",
+    "operator": "ICAIC",
+    "image": "/nearby-photos/cine-yara.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Cine_Yara.jpg",
+    "text": {
+      "zh": {
+        "name": "亚拉影院",
+        "intro": "在拉兰帕街口看影院的转角立面和当日排片。",
+        "tip": "从科佩利亚过来，先看街角招牌及场次，再决定是否进场。",
+        "highlight": "这里曾以 Radiocentro 为名，临街入口让它成为哈瓦那电影生活中醒目的集合点。",
+        "route": "沿 23 街走到影院转角，查看入口海报，再到对面看整栋建筑。",
+        "photo": "从路口对面取影院招牌与转角，等行人灯再穿街。"
+      },
+      "en": {
+        "name": "Cine Yara",
+        "intro": "See the corner façade and current programme of the cinema at La Rampa.",
+        "tip": "Walk over from Coppelia and check the marquee for sessions before buying a ticket.",
+        "highlight": "Once known as Radiocentro, the street-facing entrance became a familiar meeting point for Havana cinema audiences.",
+        "route": "Follow Calle 23 to the corner, read the posters by the entrance and see the whole building from across the street.",
+        "photo": "Frame the sign and corner from the opposite pavement, crossing with the pedestrian signal."
+      },
+      "es": {
+        "name": "Cine Yara",
+        "intro": "Mira la fachada de esquina y la cartelera del cine en La Rampa.",
+        "tip": "Ven desde Coppelia y consulta la marquesina antes de comprar una entrada.",
+        "highlight": "Conocido antiguamente como Radiocentro, su acceso a pie de calle es punto de encuentro del público de cine habanero.",
+        "route": "Llega por la calle 23, lee los carteles junto a la entrada y observa el edificio desde enfrente.",
+        "photo": "Encuadra el letrero y la esquina desde la otra acera y cruza con el semáforo peatonal."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "hotel-habana-libre",
+    "mapQuery": "Hotel Habana Libre",
+    "address": "Calle L entre 23 y 25",
+    "area": "vedado",
+    "access": "facade",
+    "operator": "Meliá Hotels International",
+    "image": "/nearby-photos/hotel-habana-libre.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Hotel_Habana_Libre.jpg",
+    "text": {
+      "zh": {
+        "name": "哈瓦那自由酒店",
+        "intro": "在 L 街仰看酒店高楼和立面的陶瓷壁画。",
+        "tip": "以外观停留为主，拍完后可继续到亚拉影院与科佩利亚。",
+        "highlight": "原哈瓦那希尔顿大楼的入口保留了阿梅莉亚·佩拉埃斯设计的彩色壁画。",
+        "route": "从 L 街走到入口前，先看低处壁画，再退到对街观察塔楼比例。",
+        "photo": "用竖幅拍下底层壁画和向上延伸的窗列。"
+      },
+      "en": {
+        "name": "Habana Libre Hotel",
+        "intro": "Look up from Calle L at the hotel tower and its ceramic mural.",
+        "tip": "Make this an exterior stop, then continue to Cine Yara and Coppelia.",
+        "highlight": "The former Havana Hilton has a colourful entrance mural designed by Amelia Peláez.",
+        "route": "Approach from Calle L, take in the low mural and step across the street to see the proportions of the tower.",
+        "photo": "Use a vertical composition for the mural and the rows of windows above it."
+      },
+      "es": {
+        "name": "Hotel Habana Libre",
+        "intro": "Alza la vista desde la calle L hacia la torre del hotel y su mural cerámico.",
+        "tip": "Haz una parada exterior y sigue después hacia el cine Yara y Coppelia.",
+        "highlight": "El antiguo Havana Hilton conserva un mural de entrada diseñado por Amelia Peláez.",
+        "route": "Acércate desde L, mira el mural y observa las proporciones de la torre desde la acera opuesta.",
+        "photo": "Usa un encuadre vertical para reunir el mural y las hileras de ventanas."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "hotel-nacional",
+    "mapQuery": "Hotel Nacional de Cuba",
+    "address": "Calle 21 y Calle O",
+    "area": "vedado",
+    "access": "business",
+    "operator": "Gran Caribe",
+    "image": "/nearby-photos/hotel-nacional.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:The_Hotel_Nacional%2C_Havana%2C_Cuba_LCCN2010638840.jpg",
+    "text": {
+      "zh": {
+        "name": "古巴国家酒店",
+        "intro": "从维达多的山坡看酒店双塔，再从海滨方向辨认它的轮廓。",
+        "tip": "需要在酒店园地或露台停留时，先向接待处问当天访客安排。",
+        "highlight": "酒店立于塔加纳纳丘，顶部双塔在海滨一带辨识度很高。",
+        "route": "由 O 街上坡到门前看主立面，下坡后从公共步道回望。",
+        "photo": "在公共海滨步道取酒店与坡地同框。"
+      },
+      "en": {
+        "name": "Hotel Nacional de Cuba",
+        "intro": "See the twin towers on the Vedado hillside and pick out the hotel again from the waterfront.",
+        "tip": "Ask reception about visitor access if you plan to stay in the hotel gardens or on the terrace.",
+        "highlight": "The hotel stands on Taganana Hill, with twin towers that make it easy to spot from the waterfront.",
+        "route": "Walk up Calle O to see the entrance façade. Head back down and look up again from the public promenade.",
+        "photo": "Frame the hotel and the slope from the public waterfront path."
+      },
+      "es": {
+        "name": "Hotel Nacional de Cuba",
+        "intro": "Mira las dos torres en la loma del Vedado y vuelve a reconocerlas desde el litoral.",
+        "tip": "Pregunta en recepción por el acceso para visitantes si quieres quedarte en el jardín o la terraza.",
+        "highlight": "El hotel se alza en la loma de Taganana y sus torres se distinguen desde el paseo costero.",
+        "route": "Sube por la calle O hasta la fachada de entrada y vuelve a mirar el conjunto desde el paseo público.",
+        "photo": "Encuadra el hotel con la ladera desde el paseo público del litoral."
+      }
+    },
+    "archivePhoto": true
+  },
+  {
+    "slug": "malecon",
+    "mapQuery": "Malecón de La Habana",
+    "address": "Avenida de Maceo, tramo de Calle 23",
+    "area": "vedado",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/malecon.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Havana_malecon_%28cropped%29.jpg",
+    "text": {
+      "zh": {
+        "name": "哈瓦那海滨大道",
+        "intro": "从 23 街尽头走上临海步道，把海面、堤岸和街边楼房一起看。",
+        "tip": "选一段走即可。浪打上堤面时，走市区一侧的人行道。",
+        "highlight": "长堤串起维达多、中心区与老城边缘，转弯处能回看沿线楼群。",
+        "route": "从 23 街下到海边，沿公共步道向东走到视野打开处，再折返。",
+        "photo": "站在干燥步道上，让海堤曲线把视线带往远处楼群。"
+      },
+      "en": {
+        "name": "Havana Malecón",
+        "intro": "Step onto the waterfront from Calle 23, where the seawall, water and street façades share the view.",
+        "tip": "Pick a short section. If waves are washing over the wall, use the pavement on the city side.",
+        "highlight": "The long seawall joins Vedado, Centro Habana and the edge of the old town. The bends offer views back along the skyline.",
+        "route": "Walk down Calle 23, follow the public promenade east until the view opens, then turn back.",
+        "photo": "From a dry stretch of pavement, use the curve of the wall to lead into the distant buildings."
+      },
+      "es": {
+        "name": "Malecón de La Habana",
+        "intro": "Baja por la calle 23 hasta un paseo donde coinciden el mar, el muro y las fachadas.",
+        "tip": "Elige un tramo corto. Si el oleaje rebasa el muro, camina por la acera del lado de la ciudad.",
+        "highlight": "El muro enlaza el Vedado, Centro Habana y el borde del casco antiguo. Las curvas permiten mirar atrás hacia las fachadas.",
+        "route": "Baja por la calle 23, sigue hacia el este por el paseo público hasta que se abra la vista y regresa.",
+        "photo": "Desde un tramo seco, usa la curva del muro para llevar la mirada hacia los edificios lejanos."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "estadio-latinoamericano",
+    "mapQuery": "Estadio Latinoamericano",
+    "address": "Calle Pedro Pérez, Cerro",
+    "area": "vedado",
+    "access": "event",
+    "operator": "",
+    "image": "/nearby-photos/estadio-latinoamericano.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Estadio_Latinoamericano.jpg",
+    "text": {
+      "zh": {
+        "name": "拉丁美洲棒球场",
+        "intro": "到塞罗区的棒球场认识哈瓦那的比赛日。",
+        "tip": "观赛以赛程和球票为准，散场时提前选定上车街口。",
+        "highlight": "球场是工业队的主场，赛时最能体会看台与街区之间的联系。",
+        "route": "先找到球票指定入口，进场后按分区找座，赛后沿公路离开。",
+        "photo": "从公共街面拍入口标志和球场体量，比赛日把通道留给入场观众。"
+      },
+      "en": {
+        "name": "Estadio Latinoamericano",
+        "intro": "Get to know baseball match day at the stadium in Cerro.",
+        "tip": "Plan around the fixture and ticket. Pick your street corner for the ride back before the crowd leaves.",
+        "highlight": "The Industriales play here, and a game shows the connection between the stands and the surrounding neighbourhood.",
+        "route": "Find the entrance on the ticket, locate your seating section and leave via the public street after the game.",
+        "photo": "Photograph the entrance sign and stadium from the street. Keep the gates clear on match day."
+      },
+      "es": {
+        "name": "Estadio Latinoamericano",
+        "intro": "Conoce el ambiente de un día de béisbol en el estadio del Cerro.",
+        "tip": "Organiza la visita según el calendario y la entrada. Elige con antelación la esquina de recogida.",
+        "highlight": "Es la sede de Industriales y un partido muestra la relación entre las gradas y el barrio.",
+        "route": "Encuentra el acceso de tu entrada, localiza el sector y vuelve a la calle al terminar.",
+        "photo": "Fotografía el letrero y el volumen del estadio desde la calle. Deja libres los accesos los días de partido."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "callejon-de-hamel",
+    "mapQuery": "Callejón de Hamel",
+    "address": "Entre Aramburu y Hospital, Cayo Hueso",
+    "area": "centro",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/callejon-de-hamel.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Callejon_de_Hamel._Centro_Habana%2C_La_Habana%2C_Cuba._Agosto_de_2016_03.jpg",
+    "text": {
+      "zh": {
+        "name": "哈梅尔艺术巷",
+        "intro": "顺着彩绘墙与再生材料雕塑走进非裔古巴公共艺术。",
+        "tip": "白天观察墙面细节。想听现场音乐，先查看当天活动。",
+        "highlight": "萨尔瓦多·冈萨雷斯的创作把狭巷变成连续的户外作品。",
+        "route": "从阿兰布鲁街进入，沿墙找立体装置，从医院街一端离开。",
+        "photo": "在巷口用墙面作引导线，留出居民出入空间。"
+      },
+      "en": {
+        "name": "Callejón de Hamel",
+        "intro": "Follow painted walls and sculpture made from reused materials into a lane of Afro-Cuban public art.",
+        "tip": "Go by daylight for the wall details. Check the day’s programme if you want live music.",
+        "highlight": "Salvador González turned the narrow lane into a continuous outdoor artwork.",
+        "route": "Enter at Aramburu, pause at the three-dimensional pieces and exit at Hospital.",
+        "photo": "Use the walls as leading lines from the mouth of the lane and keep residents' doors clear."
+      },
+      "es": {
+        "name": "Callejón de Hamel",
+        "intro": "Sigue los muros pintados y las esculturas de materiales reutilizados de este callejón de arte afrocubano.",
+        "tip": "Ven de día para ver los detalles. Consulta la programación si buscas música en directo.",
+        "highlight": "Salvador González convirtió el callejón en una obra continua al aire libre.",
+        "route": "Entra por Aramburu, detente ante las piezas en relieve y sal por Hospital.",
+        "photo": "Usa los muros como líneas de fuga desde la entrada y deja libres los accesos de los vecinos."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "torreon-san-lazaro",
+    "mapQuery": "Torreón de San Lázaro",
+    "address": "San Lázaro junto al Parque Antonio Maceo",
+    "area": "centro",
+    "access": "facade",
+    "operator": "",
+    "image": "/nearby-photos/torreon-san-lazaro.jpg",
+    "credit": "https://www.tripadvisor.com.br/Attraction_Review-g147271-d10162783-Reviews-Torreon_de_San_Lazaro-Havana_Ciudad_de_la_Habana_Province_Cuba.html",
+    "text": {
+      "zh": {
+        "name": "圣拉萨罗瞭望塔",
+        "intro": "中心区海边留着一座低矮的石砌海防瞭望塔。",
+        "tip": "在公共区域看塔身外部，从海滨过来时走街口过街。",
+        "highlight": "圆柱形塔身和窄开口体现旧时的海岸瞭望功能。",
+        "route": "从马塞奥公园边缘接近，绕到允许通行的一侧观察砌石。",
+        "photo": "用低机位把石塔和海边天空放在同一画面。"
+      },
+      "en": {
+        "name": "Torreón de San Lázaro",
+        "intro": "A low stone coastal watchtower stands by the shore in Centro Habana.",
+        "tip": "View the exterior from public space and cross at the street corner when coming from the waterfront.",
+        "highlight": "The cylindrical stonework and narrow openings reflect its role in coastal surveillance.",
+        "route": "Approach from the park edge and look at the masonry from the accessible side.",
+        "photo": "Use a low angle to bring the stone tower and coastal sky together."
+      },
+      "es": {
+        "name": "Torreón de San Lázaro",
+        "intro": "Junto al litoral de Centro Habana queda una torre baja de vigilancia construida en piedra.",
+        "tip": "Mira el exterior desde el espacio público y cruza por la esquina si vienes del paseo costero.",
+        "highlight": "El cuerpo cilíndrico y las aberturas estrechas reflejan su antigua función de vigilancia.",
+        "route": "Acércate desde el borde del parque y observa la mampostería desde el lado accesible.",
+        "photo": "Encuadra desde abajo para reunir la piedra y el cielo del litoral."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "parque-antonio-maceo",
+    "mapQuery": "Parque Antonio Maceo",
+    "address": "Avenida de Maceo y Belascoaín",
+    "area": "centro",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/parque-antonio-maceo.jpg",
+    "credit": "https://www.cibercuba.com/lecturas/parque-y-monumento-maceo",
+    "text": {
+      "zh": {
+        "name": "安东尼奥·马塞奥公园",
+        "intro": "在海滨大道南侧停留，看马塞奥的骑马纪念像。",
+        "tip": "从圣拉萨罗街一侧进公园，之后可往海边继续。",
+        "highlight": "雕像立于开阔空间，从园路不同位置都能看出骑手和马的轮廓。",
+        "route": "从公园内找骑像正面，再沿铺装园路走向海滨一侧。",
+        "photo": "在园路上留足前景，把马匹和基座拍全。"
+      },
+      "en": {
+        "name": "Parque Antonio Maceo",
+        "intro": "Pause south of the Malecón to see Antonio Maceo’s equestrian monument.",
+        "tip": "Enter from the San Lázaro side and continue toward the waterfront afterwards.",
+        "highlight": "The monument stands in an open space where the horse and rider are easy to see from several paths.",
+        "route": "Find the front of the statue from inside the park, then follow the paved path toward the waterfront.",
+        "photo": "Leave foreground space on the path and fit the horse and pedestal in the frame."
+      },
+      "es": {
+        "name": "Parque Antonio Maceo",
+        "intro": "Detente al sur del Malecón para ver el monumento ecuestre a Antonio Maceo.",
+        "tip": "Entra por el lado de San Lázaro y continúa después hacia el litoral.",
+        "highlight": "El monumento ocupa un espacio abierto desde el que se distingue bien el perfil del caballo y el jinete.",
+        "route": "Busca el frente de la estatua desde el parque y sigue el sendero pavimentado hacia el mar.",
+        "photo": "Deja espacio en primer plano para que entren el caballo y el pedestal."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "la-guarida",
+    "mapQuery": "La Guarida",
+    "address": "Concordia 418, entre Gervasio y Escobar",
+    "area": "centro",
+    "access": "business",
+    "operator": "La Guarida",
+    "image": "/nearby-photos/la-guarida.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:La_Guarida_Building_%283208146670%29.jpg",
+    "text": {
+      "zh": {
+        "name": "拉瓜里达餐厅",
+        "intro": "沿协和街找到由旧宅改造的餐厅和电影取景地。",
+        "tip": "想用餐先订位。楼梯是到访的一部分，有行动需求可先询问接待。",
+        "highlight": "旧楼的楼梯与餐厅相连，《草莓与巧克力》让这栋房子为更多人熟悉。",
+        "route": "从 Concordia 找 418 号入口，按餐厅指示上楼，离开时回到临街门口。",
+        "photo": "先拍街面门口，楼梯拍摄留意住户与用餐客人通行。"
+      },
+      "en": {
+        "name": "La Guarida",
+        "intro": "Find a restaurant and film location in a converted house on Calle Concordia.",
+        "tip": "Book ahead for a meal. There are stairs, so ask about access before visiting if needed.",
+        "highlight": "The old staircase leads to the restaurant. Strawberry and Chocolate brought the house to a wider audience.",
+        "route": "Find number 418 on Concordia, follow the restaurant signs upstairs and leave through the street entrance.",
+        "photo": "Start with the street doorway. Keep the stairs clear of residents and diners when taking photos."
+      },
+      "es": {
+        "name": "La Guarida",
+        "intro": "Encuentra en Concordia una casa antigua convertida en restaurante y escenario de cine.",
+        "tip": "Reserva para comer. Si necesitas apoyo de movilidad, pregunta antes por las escaleras y el acceso.",
+        "highlight": "La escalera antigua conduce al restaurante. Fresa y chocolate dio a conocer la casa a un público más amplio.",
+        "route": "Busca el número 418 en Concordia, sigue la señalización hacia arriba y vuelve al portal al salir.",
+        "photo": "Empieza con una foto del portal y deja paso a residentes y comensales en la escalera."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "barrio-chino",
+    "mapQuery": "Barrio Chino de La Habana",
+    "address": "Dragones y Amistad",
+    "area": "centro",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/barrio-chino.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Chinatown_Gate_Havana.jpg",
+    "text": {
+      "zh": {
+        "name": "哈瓦那唐人街",
+        "intro": "穿过龙街牌楼，沿小街看华人社团与餐饮留下的街区痕迹。",
+        "tip": "将牌楼与街巷放在同一站，留点时间找街牌与店招。",
+        "highlight": "牌楼标出街区入口，继续深入才能看到街道尺度和社区建筑。",
+        "route": "从龙街牌楼进入，转向餐馆集中的库奇略街一带，再回到龙街。",
+        "photo": "对街拍完整牌楼，用街名牌交代地点。"
+      },
+      "en": {
+        "name": "Havana Chinatown",
+        "intro": "Go through the Dragones gateway and look for the associations and restaurants that shaped the streets.",
+        "tip": "Give yourself time beyond the gate to read signs and look along the side streets.",
+        "highlight": "The gateway marks the entrance. The smaller streets reveal the scale and architecture of the neighbourhood.",
+        "route": "Enter through the Dragones gate, explore the streets around Cuchillo and return to Dragones.",
+        "photo": "Frame the whole gateway from across the street and include the street sign."
+      },
+      "es": {
+        "name": "Barrio Chino de La Habana",
+        "intro": "Cruza el arco de Dragones y busca las huellas de sociedades y restaurantes en las calles del barrio.",
+        "tip": "Además del arco, dedica tiempo a los letreros y las calles laterales.",
+        "highlight": "La portada marca la entrada. Las calles pequeñas muestran la escala y la arquitectura del barrio.",
+        "route": "Entra por Dragones, recorre los alrededores de Cuchillo y vuelve a Dragones.",
+        "photo": "Encuadra el arco entero desde la otra acera e incluye la placa de la calle."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "el-capitolio",
+    "mapQuery": "Capitolio Nacional de Cuba",
+    "address": "Paseo de Martí entre San José y Dragones",
+    "area": "centro",
+    "access": "facade",
+    "operator": "Asamblea Nacional del Poder Popular",
+    "image": "/nearby-photos/el-capitolio.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:El_Capitolio%2C_Havana.jpg",
+    "text": {
+      "zh": {
+        "name": "古巴国会大厦",
+        "intro": "从普拉多大道看圆顶、宽阶与柱廊形成的正立面。",
+        "tip": "先从外部找全景，再走近看楼梯和门廊，馆内按现场参观安排。",
+        "highlight": "大厦的圆顶在市中心街景中很醒目，台阶抬高了正面的柱廊。",
+        "route": "由中央公园南行，从街对面看大厦，再到台阶脚下看尺度。",
+        "photo": "从对面安全人行道横拍圆顶和台阶。"
+      },
+      "en": {
+        "name": "El Capitolio",
+        "intro": "See the dome, broad staircase and colonnade from Paseo del Prado.",
+        "tip": "Start with the exterior view and move in toward the steps and portico. Follow the published arrangements for an interior visit.",
+        "highlight": "The dome stands above the downtown streets, while the stairs lift the portico high above the pavement.",
+        "route": "Walk south from Parque Central, view the building across the street and then see the scale of the entrance steps.",
+        "photo": "Use a wide frame from the opposite pavement for the dome and stairs."
+      },
+      "es": {
+        "name": "Capitolio Nacional",
+        "intro": "Observa desde el Prado la cúpula, la gran escalinata y la columnata de la fachada.",
+        "tip": "Empieza con la vista exterior y acércate a los escalones. Para el interior, sigue las indicaciones de visita.",
+        "highlight": "La cúpula domina las calles del centro y la escalinata eleva el pórtico sobre la acera.",
+        "route": "Ve al sur desde el Parque Central, mira el edificio desde enfrente y acércate al pie de la escalinata.",
+        "photo": "Desde la acera opuesta, usa un plano amplio para incluir cúpula y escalinata."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "gran-teatro",
+    "mapQuery": "Gran Teatro de La Habana Alicia Alonso",
+    "address": "Paseo de Martí y San Rafael",
+    "area": "centro",
+    "access": "facade",
+    "operator": "",
+    "image": "/nearby-photos/gran-teatro.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Gran_Teatro_de_La_Habana.jpg",
+    "text": {
+      "zh": {
+        "name": "哈瓦那大剧院",
+        "intro": "面向中央公园，剧院的塔楼、雕塑和石刻值得逐层看。",
+        "tip": "把外观和演出分开计划。若专程看表演，按当期公布的场地和节目安排。",
+        "highlight": "剧院所在的加利西亚中心建筑以繁复外墙和角塔著称。",
+        "route": "从中央公园对望整座剧院，再沿普拉多大道一侧看门口和柱饰。",
+        "photo": "从公园边缘拍全屋顶，再用长焦看塔顶雕塑。"
+      },
+      "en": {
+        "name": "Gran Teatro de La Habana",
+        "intro": "Look up from Parque Central at the theatre’s towers, figures and carved façade.",
+        "tip": "Plan the exterior visit separately from a performance. Check the current programme and venue before buying a ticket.",
+        "highlight": "The Galician Centre building is known for its elaborate stonework and corner towers.",
+        "route": "Start across the road in Parque Central, then follow Prado to inspect the entrance and columns.",
+        "photo": "Fit the roofline from the park edge, then use a longer lens for the statues."
+      },
+      "es": {
+        "name": "Gran Teatro de La Habana",
+        "intro": "Mira desde el Parque Central las torres, esculturas y tallas de la fachada.",
+        "tip": "Organiza por separado la vista exterior y una función. Consulta la programación y la sede vigentes.",
+        "highlight": "El edificio del Centro Gallego se distingue por su fachada ornamentada y sus torres de esquina.",
+        "route": "Empieza frente al teatro desde el parque y sigue por el Prado hasta el acceso y sus columnas.",
+        "photo": "Desde el borde del parque, encuadra todo el tejado y luego acerca las esculturas de las torres."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "parque-central",
+    "mapQuery": "Parque Central de La Habana",
+    "address": "Entre Prado y Zulueta, junto a San Rafael",
+    "area": "centro",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/parque-central.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Havana_-_Parque_Central.jpg",
+    "text": {
+      "zh": {
+        "name": "哈瓦那中央公园",
+        "intro": "从绿荫与马蒂雕像所在的公园望向大剧院和老城入口。",
+        "tip": "适合做市中心的会合点，先约在雕像一侧，避免只说公园门口。",
+        "highlight": "马蒂雕像位于公园中部，周边建筑把公园围成一座城市客厅。",
+        "route": "走近雕像，再沿公园西侧看剧院，最后从东边进入老城街道。",
+        "photo": "从树下取开阔处，以雕像或剧院作画面中心。"
+      },
+      "en": {
+        "name": "Parque Central",
+        "intro": "Look from the shaded park and Martí monument toward the Grand Theatre and the old-town streets.",
+        "tip": "Use it as a downtown meeting point. Agree on a side of the statue to make the meetup easy.",
+        "highlight": "The Martí monument anchors a public space enclosed by distinctive city buildings.",
+        "route": "Approach the monument, look toward the theatre from the west side, and leave east for the old town.",
+        "photo": "Frame the monument or theatre through the shade from the edge of the open area."
+      },
+      "es": {
+        "name": "Parque Central",
+        "intro": "Mira desde el parque arbolado y el monumento a Martí hacia el teatro y las calles del casco antiguo.",
+        "tip": "Úsalo como punto de encuentro en el centro. Acuerda un lado de la estatua para encontraros.",
+        "highlight": "La estatua de Martí ocupa el centro de un espacio rodeado de edificios emblemáticos.",
+        "route": "Acércate a la estatua, mira el teatro desde el oeste y sal hacia las calles del lado este.",
+        "photo": "Desde la sombra, usa la estatua o el teatro como centro del encuadre."
+      }
+    },
+    "archivePhoto": true
+  },
+  {
+    "slug": "paseo-del-prado",
+    "mapQuery": "Paseo del Prado de La Habana",
+    "address": "Paseo de Martí entre Parque Central y el Malecón",
+    "area": "centro",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/paseo-del-prado.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Paseo_del_Prado%2C_Havana.jpg",
+    "text": {
+      "zh": {
+        "name": "普拉多大道",
+        "intro": "沿大道中央的步行林荫道，由市中心一路走向海风。",
+        "tip": "从中央公园往北走较顺，过横街时留意两侧车道。",
+        "highlight": "宽阔中轴与两侧街墙形成清楚的透视，狮子雕塑是辨认大道的地标。",
+        "route": "从公园北端上步道，沿树荫向北经过狮像，最后在海滨大道前收尾。",
+        "photo": "居中拍树列与铺地的透视，过街再拍大道尽头。"
+      },
+      "en": {
+        "name": "Paseo del Prado",
+        "intro": "Take the tree-lined central promenade from downtown toward the sea breeze.",
+        "tip": "Walk north from Parque Central and watch the traffic lanes at cross streets.",
+        "highlight": "The broad central axis gives long views between the façades, and the lion sculptures mark the promenade.",
+        "route": "Join the path north of Parque Central, follow the shade past the lions and finish before the Malecón.",
+        "photo": "Center the lines of trees and paving, then frame the end of the boulevard from the crossing."
+      },
+      "es": {
+        "name": "Paseo del Prado",
+        "intro": "Camina por el paseo central arbolado desde el centro hasta la brisa del mar.",
+        "tip": "Sal del Parque Central hacia el norte y presta atención al tráfico en las calles transversales.",
+        "highlight": "El eje ancho crea perspectivas entre las fachadas y las esculturas de leones marcan el recorrido.",
+        "route": "Toma el paseo al norte del parque, sigue la sombra junto a los leones y termina antes del Malecón.",
+        "photo": "Centra las filas de árboles y el pavimento. Encuadra el final del paseo desde el cruce."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "bellas-artes-arte-cubano",
+    "mapQuery": "Museo Nacional de Bellas Artes Edificio de Arte Cubano",
+    "address": "Trocadero entre Zulueta y Monserrate",
+    "area": "centro",
+    "access": "venue",
+    "operator": "Museo Nacional de Bellas Artes de Cuba",
+    "image": "/nearby-photos/bellas-artes-arte-cubano.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Bellas_Artes_%28La_Havana%29_20250830_005.jpg",
+    "text": {
+      "zh": {
+        "name": "古巴国家美术馆古巴艺术馆",
+        "intro": "到特罗卡德罗街的馆舍看古巴艺术收藏。",
+        "tip": "导航选古巴艺术馆，留时间细看一组作品，另一馆舍适合另排。",
+        "highlight": "古巴艺术馆展出不同年代的本国作品，比较题材与绘画方式比匆忙看完更有收获。",
+        "route": "从特罗卡德罗入口开始，先看导览选一层，再按展厅动线参观。",
+        "photo": "从街外拍馆舍入口，展品拍摄按展厅指示。"
+      },
+      "en": {
+        "name": "National Museum of Fine Arts – Cuban Art Building",
+        "intro": "Go to the Trocadero building for the Cuban art collection.",
+        "tip": "Choose the Cuban Art Building on the map. Give one group of works time and schedule the other building separately.",
+        "highlight": "The Cuban collection spans different periods. Compare subjects and painting styles as you move through the rooms.",
+        "route": "Enter from Trocadero, choose a floor using the visitor map, then follow the galleries on that level.",
+        "photo": "Photograph the entrance from the street and follow gallery rules for photographing art."
+      },
+      "es": {
+        "name": "Museo Nacional de Bellas Artes – Edificio de Arte Cubano",
+        "intro": "Ve a la sede de Trocadero para recorrer la colección de arte cubano.",
+        "tip": "Selecciona el Edificio de Arte Cubano en el mapa. Dedica tiempo a un grupo de obras y agenda la otra sede aparte.",
+        "highlight": "La colección reúne obras de diferentes épocas que permiten comparar temas y técnicas pictóricas.",
+        "route": "Entra por Trocadero, escoge un nivel con el plano y sigue la secuencia de salas.",
+        "photo": "Fotografía el acceso desde la calle y sigue las indicaciones de las salas para las obras."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "museo-de-la-revolucion",
+    "mapQuery": "Museo de la Revolución La Habana",
+    "address": "Refugio 1, entre Monserrate y Zulueta",
+    "area": "vieja",
+    "access": "facade",
+    "operator": "",
+    "image": "/nearby-photos/museo-de-la-revolucion.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Museo_de_la_Revolucion_Havana.jpg",
+    "text": {
+      "zh": {
+        "name": "革命博物馆旧总统府",
+        "intro": "从街外看带圆顶的旧总统府，认识这座建筑的两重身份。",
+        "tip": "把旧总统府列为外观停留，室内展览另看馆方发布的开放安排。",
+        "highlight": "原总统府后来成为革命博物馆。圆顶、台阶与正门是街面上最容易辨认的部分。",
+        "route": "从 Refugio 街看正面，沿公共人行道转到侧面辨认圆顶。",
+        "photo": "在街对面取正门和圆顶，避让来往车辆。"
+      },
+      "en": {
+        "name": "Museum of the Revolution – Former Presidential Palace",
+        "intro": "See the domed former Presidential Palace from the street and trace its two roles.",
+        "tip": "Plan an exterior stop and check the museum’s announcements before planning an interior visit.",
+        "highlight": "The former Presidential Palace became the Museum of the Revolution. Its dome, staircase and entrance stand out from the street.",
+        "route": "Start on Refugio and follow the public sidewalk around the side to look back at the dome.",
+        "photo": "Frame the entrance and dome from the opposite pavement, clear of traffic."
+      },
+      "es": {
+        "name": "Museo de la Revolución – Antiguo Palacio Presidencial",
+        "intro": "Mira desde la calle el antiguo Palacio Presidencial con cúpula y sus dos etapas.",
+        "tip": "Planea una visita exterior y consulta los avisos del museo antes de organizar una entrada.",
+        "highlight": "El antiguo palacio pasó a ser el Museo de la Revolución. La cúpula, la escalinata y la portada destacan desde la calle.",
+        "route": "Empieza en Refugio y sigue por la acera lateral para volver a mirar la cúpula.",
+        "photo": "Encuadra la portada y la cúpula desde la acera de enfrente, fuera del tráfico."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "castillo-de-la-punta",
+    "mapQuery": "Castillo de San Salvador de la Punta",
+    "address": "Paseo de Martí y Malecón",
+    "area": "vieja",
+    "access": "facade",
+    "operator": "",
+    "image": "/nearby-photos/castillo-de-la-punta.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Castillo_San_Salvador_de_la_Punta%2C_Havana%2C_Cuba.jpg",
+    "text": {
+      "zh": {
+        "name": "圣萨尔瓦多角堡",
+        "intro": "在普拉多大道入海处观察海湾这一侧的低矮要塞。",
+        "tip": "先走到城堡临陆一侧，海风大时从开阔人行道看外观即可。",
+        "highlight": "石墙面向港口入口，与对岸的莫罗堡共同构成港口防御景观。",
+        "route": "由普拉多大道北端到堡边，顺公共步道绕到海湾视线打开处。",
+        "photo": "取低石墙与对岸灯塔同框，留出海湾水面。"
+      },
+      "en": {
+        "name": "Castillo de San Salvador de la Punta",
+        "intro": "See the low fort where Paseo del Prado reaches the mouth of the bay.",
+        "tip": "Approach from the land side first. Use the broad pavement for the exterior view in strong sea winds.",
+        "highlight": "Its stone walls face the harbour entrance, forming a pair of defensive landmarks with El Morro across the channel.",
+        "route": "Reach the fort from the north end of Prado and follow the public path until the view over the bay opens up.",
+        "photo": "Fit the low wall and the lighthouse across the bay in one frame with water in between."
+      },
+      "es": {
+        "name": "Castillo de San Salvador de la Punta",
+        "intro": "Mira la fortaleza baja donde el Prado llega a la boca de la bahía.",
+        "tip": "Acércate primero por tierra. Con viento fuerte, mira el exterior desde la acera ancha.",
+        "highlight": "Los muros miran a la entrada del puerto y forman un conjunto defensivo con el Morro, al otro lado.",
+        "route": "Llega desde el extremo norte del Prado y sigue la acera pública hasta que se abra la vista de la bahía.",
+        "photo": "Encuadra el muro bajo y el faro de enfrente dejando agua visible entre ambos."
+      }
+    },
+    "archivePhoto": true
+  },
+  {
+    "slug": "havana-cathedral",
+    "mapQuery": "Catedral de San Cristóbal de La Habana",
+    "address": "Calle Empedrado, Plaza de la Catedral",
+    "area": "vieja",
+    "access": "venue",
+    "operator": "Arquidiócesis de San Cristóbal de La Habana",
+    "image": "/nearby-photos/havana-cathedral.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Havana_-_Cathedral_exterior.jpg",
+    "text": {
+      "zh": {
+        "name": "哈瓦那主教座堂",
+        "intro": "看巴洛克正面与不对称钟楼，也可按教堂安排进堂参观。",
+        "tip": "先在广场看建筑，礼拜时留出正门和堂内通道。",
+        "highlight": "石立面的曲线和两侧不同宽度的塔楼构成辨识度很高的正面。",
+        "route": "从 Empedrado 街进广场，退到对边看两塔，再到门口找参观指引。",
+        "photo": "退到广场斜对角，把双塔放在同一张照片里。"
+      },
+      "en": {
+        "name": "Havana Cathedral",
+        "intro": "Look at the Baroque front and unequal towers. Visit the interior according to church arrangements.",
+        "tip": "See the architecture from the plaza first and leave the doorway and aisles clear during services.",
+        "highlight": "Curving stonework and towers of different widths make the front easy to recognise.",
+        "route": "Enter the square from Empedrado, step back to compare the towers, then check the signs at the door.",
+        "photo": "Take a diagonal view from the plaza to fit both towers."
+      },
+      "es": {
+        "name": "Catedral de La Habana",
+        "intro": "Mira la fachada barroca y las torres desiguales. Visita el interior según las indicaciones del templo.",
+        "tip": "Empieza por la arquitectura desde la plaza y deja libres las puertas y pasillos durante el culto.",
+        "highlight": "Las curvas de piedra y las torres de distinto ancho distinguen la fachada.",
+        "route": "Entra por Empedrado, aléjate para comparar las torres y consulta los avisos de la puerta.",
+        "photo": "Busca un ángulo diagonal en la plaza para incluir las dos torres."
+      }
+    },
+    "archivePhoto": true
+  },
+  {
+    "slug": "plaza-de-la-catedral",
+    "mapQuery": "Plaza de la Catedral",
+    "address": "Empedrado y San Ignacio",
+    "area": "vieja",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/plaza-de-la-catedral.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Catedral_of_Havana_%28Jan_2014%29.jpg",
+    "text": {
+      "zh": {
+        "name": "主教座堂广场",
+        "intro": "在石铺广场四周看拱廊与宅邸如何围合空间。",
+        "tip": "沿广场周边慢走。想拍铺地和外墙，建议在清晨来。",
+        "highlight": "围合广场的不只教堂，侧边宅邸与拱廊也保留了老城广场的尺度。",
+        "route": "从圣伊格纳西奥街进入，沿边走一圈，再从 Empedrado 街离开。",
+        "photo": "靠侧边拱廊斜拍铺地和对侧宅邸。"
+      },
+      "en": {
+        "name": "Plaza de la Catedral",
+        "intro": "Walk around the stone square to see how its houses and arcades enclose the space.",
+        "tip": "Take a slow lap of the edge. Come early for photographs of the paving and façades.",
+        "highlight": "The houses and porticoes along its sides help retain the intimate scale of an old-town square.",
+        "route": "Enter from San Ignacio, circle the perimeter and leave along Empedrado.",
+        "photo": "Shoot across the paving from beside an arcade to the buildings on the opposite side."
+      },
+      "es": {
+        "name": "Plaza de la Catedral",
+        "intro": "Rodea la plaza empedrada para ver cómo la enmarcan casas y soportales.",
+        "tip": "Camina despacio por el borde. Ven temprano para fotografiar el suelo y las fachadas.",
+        "highlight": "Las casonas y los portales laterales conservan la escala recogida de una plaza del casco antiguo.",
+        "route": "Entra por San Ignacio, da la vuelta por el perímetro y sal por Empedrado.",
+        "photo": "Fotografía en diagonal desde un soportal para incluir el pavimento y las casas de enfrente."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "plaza-de-armas",
+    "mapQuery": "Plaza de Armas La Habana",
+    "address": "Tacón y Obispo",
+    "area": "vieja",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/plaza-de-armas.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_-_Havana.jpg",
+    "text": {
+      "zh": {
+        "name": "武器广场",
+        "intro": "绕花园步道行走，把港边古堡与广场宅邸串成一段。",
+        "tip": "适合从奥比斯波街步行抵达，先看树荫中的广场，再决定进哪座场馆。",
+        "highlight": "广场的树木、步道与塞斯佩德斯雕像，让这里与老城其他石铺广场有不同的空间感。",
+        "route": "由 Obispo 进入，经花园中心走向 Tacón 一侧，再沿广场边缘往港口。",
+        "photo": "选一条花园小径作前景，把雕像和树冠一起拍进去。"
+      },
+      "en": {
+        "name": "Plaza de Armas",
+        "intro": "Follow the garden paths between a harbour fort and the palaces lining the square.",
+        "tip": "Walk in from Obispo, see the shaded square first and then pick a venue to visit.",
+        "highlight": "The trees, paths and statue of Carlos Manuel de Céspedes give it a different feel from the old town’s paved plazas.",
+        "route": "Enter from Obispo, pass through the centre of the garden toward Tacón and then skirt the square toward the harbour.",
+        "photo": "Use a garden path as the foreground and include the statue and canopy."
+      },
+      "es": {
+        "name": "Plaza de Armas",
+        "intro": "Recorre los senderos del jardín entre un castillo del puerto y los palacios de la plaza.",
+        "tip": "Llega a pie por Obispo, mira primero la plaza sombreada y elige después un recinto para visitar.",
+        "highlight": "Los árboles, senderos y la estatua de Céspedes dan un carácter distinto al de las plazas empedradas.",
+        "route": "Entra desde Obispo, cruza el centro del jardín hacia Tacón y bordea la plaza hacia el puerto.",
+        "photo": "Usa un sendero en primer plano y encuadra la estatua entre las copas."
+      }
+    },
+    "archivePhoto": true
+  },
+  {
+    "slug": "el-templete",
+    "mapQuery": "El Templete La Habana",
+    "address": "Baratillo, costado oriental de la Plaza de Armas",
+    "area": "vieja",
+    "access": "facade",
+    "operator": "Oficina del Historiador de la Ciudad de La Habana",
+    "image": "/nearby-photos/el-templete.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:El_Templete_-_Havana%2C_Cuba.jpg",
+    "text": {
+      "zh": {
+        "name": "小神殿",
+        "intro": "在武器广场东侧看小型新古典建筑与木棉树所在的围院。",
+        "tip": "先从广场一侧看外观。希望进小院时到门口查看参观安排。",
+        "highlight": "柱廊小堂纪念哈瓦那早期建城传统，庭院和木棉树也是建筑的一部分。",
+        "route": "从广场花园向港边走，找到围院，从正面看柱廊，再沿栏杆外侧看庭院。",
+        "photo": "穿过前景栏杆找正面构图，保留小堂和树在画面中的距离。"
+      },
+      "en": {
+        "name": "El Templete",
+        "intro": "See the small neoclassical monument and its ceiba courtyard on the east side of Plaza de Armas.",
+        "tip": "Look from the square first. Read the entrance signs if you want to visit the courtyard.",
+        "highlight": "The columned building commemorates early traditions around the founding of Havana, with the ceiba and courtyard part of the site.",
+        "route": "Walk from the square garden toward the harbour, find the enclosure, then look into the courtyard from outside the railing.",
+        "photo": "Use the railing as foreground and leave room between the portico and tree in the frame."
+      },
+      "es": {
+        "name": "El Templete",
+        "intro": "Mira el pequeño monumento neoclásico y el patio de la ceiba al este de la Plaza de Armas.",
+        "tip": "Empieza desde la plaza. Lee los carteles de la entrada si quieres visitar el patio.",
+        "highlight": "El pórtico recuerda las tradiciones de la fundación de La Habana. El patio y la ceiba forman parte del conjunto.",
+        "route": "Camina del jardín hacia el puerto, localiza el recinto y observa el patio desde fuera de la reja.",
+        "photo": "Usa la reja en primer plano y deja espacio entre el pórtico y el árbol."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "palacio-capitanes-generales",
+    "mapQuery": "Museo de la Ciudad Palacio de los Capitanes Generales",
+    "address": "Tacón 1, entre O’Reilly y Obispo",
+    "area": "vieja",
+    "access": "venue",
+    "operator": "Oficina del Historiador de la Ciudad de La Habana",
+    "image": "/nearby-photos/palacio-capitanes-generales.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Palacio_de_los_Capitanes_Generales%2C_Havana%2C_Cuba.jpg",
+    "text": {
+      "zh": {
+        "name": "总督宫城市博物馆",
+        "intro": "从武器广场的拱廊进旧总督宫，看哈瓦那城市史与内院建筑。",
+        "tip": "优先给庭院和实际开放展厅留时间，进门前看当天参观安排。",
+        "highlight": "宫殿的广场立面稳重，内部则围绕庭院展开，适合比较街面与内院。",
+        "route": "从 Tacón 街进入，先看中庭轴线，再按指示参观开放展厅。",
+        "photo": "从武器广场边缘拍拱廊。内院拍摄跟随馆方指引。"
+      },
+      "en": {
+        "name": "City Museum – Palace of the Captains General",
+        "intro": "Enter the former Governor’s Palace from Plaza de Armas to see the courtyard and Havana’s city history.",
+        "tip": "Set aside time for the courtyard and the galleries open that day. Check the visitor arrangements at the entrance.",
+        "highlight": "The palace has a formal square-facing façade and a central interior courtyard with a more intimate scale.",
+        "route": "Enter from Tacón, see the courtyard axis and follow signs to the open galleries.",
+        "photo": "Frame the arcade from the square. Follow museum photography instructions in the courtyard."
+      },
+      "es": {
+        "name": "Museo de la Ciudad – Palacio de los Capitanes Generales",
+        "intro": "Entra desde la Plaza de Armas al antiguo palacio para conocer su patio y la historia de la ciudad.",
+        "tip": "Reserva tiempo para el patio y las salas abiertas. Consulta el recorrido del día en la entrada.",
+        "highlight": "La fachada formal da a la plaza; al entrar, el edificio se organiza en torno a un patio de escala más recogida.",
+        "route": "Entra por Tacón, mira el eje del patio y sigue las señales hacia las salas abiertas.",
+        "photo": "Encuadra la arquería desde la plaza y sigue las indicaciones del museo en el patio."
+      }
+    },
+    "archivePhoto": true
+  },
+  {
+    "slug": "castillo-real-fuerza",
+    "mapQuery": "Castillo de la Real Fuerza",
+    "address": "O’Reilly 2, entre Avenida del Puerto y Tacón",
+    "area": "vieja",
+    "access": "venue",
+    "operator": "",
+    "image": "/nearby-photos/castillo-real-fuerza.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Parte_lateral_del_Castillo_de_la_Real_Fuerza.jpg",
+    "text": {
+      "zh": {
+        "name": "皇家力量城堡",
+        "intro": "在港边看城堡的棱堡、壕沟与塔楼上的吉拉尔迪亚。",
+        "tip": "把这里与武器广场连走。预留时间沿外缘看棱角，进馆按现场安排。",
+        "highlight": "城堡的突出棱堡与护城壕形成几何外形，塔楼上的风向标则是更细小的识别点。",
+        "route": "从广场北侧找入口，在桥边看壕沟，再从港边回望石墙。",
+        "photo": "斜拍壕沟和一座棱堡，把石墙的转折拍出来。"
+      },
+      "en": {
+        "name": "Castillo de la Real Fuerza",
+        "intro": "See the harbour fort’s bastions, moat and the Giraldilla above its tower.",
+        "tip": "Combine it with Plaza de Armas. Allow time to look at the bastions from outside and follow the entrance arrangements for a museum visit.",
+        "highlight": "Projecting bastions and the moat give the fort its geometry, while the tower’s weathervane is its most delicate feature.",
+        "route": "Find the entrance north of the square, see the moat beside the bridge and look back at the walls from the harbour side.",
+        "photo": "Shoot diagonally across the moat to show how the walls turn at the bastion."
+      },
+      "es": {
+        "name": "Castillo de la Real Fuerza",
+        "intro": "Mira los baluartes, el foso y la Giraldilla sobre la torre del castillo portuario.",
+        "tip": "Combínalo con la Plaza de Armas. Dedica tiempo a los baluartes exteriores y consulta el acceso al museo.",
+        "highlight": "Los baluartes salientes y el foso dibujan la geometría del castillo; la veleta de la torre aporta el detalle.",
+        "route": "Busca la entrada al norte de la plaza, mira el foso desde el puente y observa los muros desde el lado del puerto.",
+        "photo": "Fotografía en diagonal sobre el foso para mostrar el giro de la muralla en el baluarte."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "plaza-vieja",
+    "mapQuery": "Plaza Vieja La Habana",
+    "address": "San Ignacio y Teniente Rey",
+    "area": "vieja",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/plaza-vieja.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Old_Square%2C_Havana.jpg",
+    "text": {
+      "zh": {
+        "name": "老广场",
+        "intro": "走到开阔的石铺广场，看色彩不同的立面、阳台和拱廊。",
+        "tip": "沿外围走一圈，再到中央找开阔视角。餐饮休息适合安排在走完这段之后。",
+        "highlight": "不同年代的宅邸围成完整街墙，底层拱廊与楼上阳台值得对照看。",
+        "route": "从 San Ignacio 进入，经中央喷泉到对侧拱廊，再从 Teniente Rey 离开。",
+        "photo": "用拱顶作画框，拍喷泉及对面的彩色立面。"
+      },
+      "en": {
+        "name": "Plaza Vieja",
+        "intro": "Explore a wide paved square ringed by colourful façades, balconies and arcades.",
+        "tip": "Walk the perimeter before moving to the centre for the open view. Pause for a drink after the loop.",
+        "highlight": "Houses of different periods form a continuous edge. Compare the lower arcades with the balconies above.",
+        "route": "Enter from San Ignacio, pass the central fountain toward the opposite arcade and exit via Teniente Rey.",
+        "photo": "Use an arch to frame the fountain and colourful buildings across the square."
+      },
+      "es": {
+        "name": "Plaza Vieja",
+        "intro": "Descubre una plaza amplia rodeada de fachadas de colores, balcones y soportales.",
+        "tip": "Da la vuelta por el borde y después entra al centro para la vista abierta. Haz una pausa para beber algo al terminar.",
+        "highlight": "Las casas de épocas distintas forman un borde continuo. Compara los soportales con los balcones superiores.",
+        "route": "Entra por San Ignacio, pasa junto a la fuente hacia el soportal opuesto y sal por Teniente Rey.",
+        "photo": "Usa un arco para enmarcar la fuente y las fachadas de colores."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "plaza-san-francisco",
+    "mapQuery": "Plaza de San Francisco de Asís La Habana",
+    "address": "Oficios y Amargura",
+    "area": "vieja",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/plaza-san-francisco.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Plaza_de_San_Francisco_de_As%C3%ADs_mosbo6.jpg",
+    "text": {
+      "zh": {
+        "name": "圣弗朗西斯科广场",
+        "intro": "从港边走入铺石广场，看狮子喷泉与石造钟楼。",
+        "tip": "适合作为港边开始的第一站，先留出人流再在喷泉旁停留。",
+        "highlight": "广场一侧面对旧修院，另一侧靠近港务建筑，能感受到教会与港口各自留下的尺度。",
+        "route": "由 Oficios 入场，绕狮子喷泉看四面，再向 Amargura 街继续。",
+        "photo": "用喷泉作前景，把后方钟楼留在竖幅顶端。"
+      },
+      "en": {
+        "name": "Plaza de San Francisco de Asís",
+        "intro": "Walk inland from the harbour to a paved square with a lion fountain and stone bell tower.",
+        "tip": "Make it your first stop from the docks. Step out of the main flow before pausing by the fountain.",
+        "highlight": "A former convent faces the square on one side and port buildings are nearby on the other.",
+        "route": "Enter via Oficios, walk around the lion fountain for different views and continue along Amargura.",
+        "photo": "Place the fountain in the foreground and keep the bell tower at the top of a vertical frame."
+      },
+      "es": {
+        "name": "Plaza de San Francisco de Asís",
+        "intro": "Entra desde el puerto a una plaza empedrada con la Fuente de los Leones y un campanario de piedra.",
+        "tip": "Haz la primera parada desde el muelle y apártate del paso principal antes de detenerte junto a la fuente.",
+        "highlight": "El antiguo convento mira a la plaza y los edificios portuarios quedan cerca del otro lado.",
+        "route": "Entra por Oficios, rodea la fuente para cambiar de perspectiva y sigue por Amargura.",
+        "photo": "Pon la fuente en primer plano y deja el campanario en la parte superior de un encuadre vertical."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "basilica-san-francisco",
+    "mapQuery": "Basílica Menor de San Francisco de Asís La Habana",
+    "address": "Oficios y Amargura, Plaza de San Francisco",
+    "area": "vieja",
+    "access": "venue",
+    "operator": "Oficina del Historiador de la Ciudad de La Habana",
+    "image": "/nearby-photos/basilica-san-francisco.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Basilica_Menor_de_San_Francisco_de_Asis_in_Havana_2016.jpg",
+    "text": {
+      "zh": {
+        "name": "圣弗朗西斯科小圣殿",
+        "intro": "在旧修院与教堂建筑中看厚实石墙和面向港边的钟楼。",
+        "tip": "逛完广场再看这座建筑。若想听音乐会，单独查当期场次。",
+        "highlight": "旧圣方济各会建筑的塔楼临广场而立，室内也用于音乐演出。",
+        "route": "从广场正面看钟楼，由 Oficios 一侧走向入口，按场馆指示入内。",
+        "photo": "靠广场另一侧抬拍塔身，再近拍门口石刻。"
+      },
+      "en": {
+        "name": "Basílica Menor de San Francisco de Asís",
+        "intro": "See the hefty stone fabric and harbour-facing bell tower of the former church and convent.",
+        "tip": "See the building after circling the square. Check the programme separately if you want a concert.",
+        "highlight": "The tower of the former Franciscan complex stands beside the plaza, and the interior hosts musical performances.",
+        "route": "Start with the tower from the square, walk toward the entrance on the Oficios side and follow visitor signs.",
+        "photo": "Look up from the far side of the square, then move closer for the carved stone by the entrance."
+      },
+      "es": {
+        "name": "Basílica Menor de San Francisco de Asís",
+        "intro": "Observa los muros de piedra y el campanario del antiguo templo y convento junto al puerto.",
+        "tip": "Mira el edificio después de recorrer la plaza. Consulta la cartelera por separado si quieres un concierto.",
+        "highlight": "La torre del conjunto franciscano da a la plaza y el interior acoge actuaciones musicales.",
+        "route": "Mira la torre desde la plaza, acércate al acceso por Oficios y sigue la señalización.",
+        "photo": "Fotografía la torre desde el otro lado de la plaza y acércate luego a las tallas de la entrada."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "teatro-marti",
+    "mapQuery": "Teatro Martí La Habana",
+    "address": "Dragones y Zulueta",
+    "area": "vieja",
+    "access": "event",
+    "operator": "Oficina del Historiador de la Ciudad de La Habana",
+    "image": "/nearby-photos/teatro-marti.jpg",
+    "credit": "https://onlinetours.es/blog/cuba/teatros-de-la-habana-vieja/",
+    "text": {
+      "zh": {
+        "name": "马蒂剧院",
+        "intro": "在老城与中心区交界看这座临街剧院的拱窗和阳台。",
+        "tip": "演出前按票面场地找入口，白天也可把外观加入国会大厦路线。",
+        "highlight": "剧院的街角立面以连排拱窗见长，与广场一侧的大剧院各有尺度。",
+        "route": "从 Dragones 走到 Zulueta 街角看立面，然后沿街找剧院门厅。",
+        "photo": "从斜对面取街角，保留两面外墙的延伸线。"
+      },
+      "en": {
+        "name": "Teatro Martí",
+        "intro": "See the arched windows and balcony of a theatre at the edge of the old town.",
+        "tip": "Use the venue on your ticket for a performance. By day, add an exterior stop to a Capitol walk.",
+        "highlight": "A row of arches gives the corner theatre a different scale from the opera house by Parque Central.",
+        "route": "Follow Dragones to the corner of Zulueta, look at the façade and walk along to the entrance.",
+        "photo": "Shoot diagonally from the opposite corner to show both sides of the building."
+      },
+      "es": {
+        "name": "Teatro Martí",
+        "intro": "Mira los vanos de arco y el balcón de un teatro en el borde del casco antiguo.",
+        "tip": "Para una función, sigue la sede indicada en la entrada. De día, suma la fachada a un paseo por el Capitolio.",
+        "highlight": "La sucesión de arcos da al teatro de esquina una escala distinta a la del Gran Teatro.",
+        "route": "Ve por Dragones hasta Zulueta, observa la fachada y sigue hacia el vestíbulo.",
+        "photo": "Fotografía en diagonal desde la esquina opuesta para mostrar los dos lados."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "fuente-de-la-india",
+    "mapQuery": "Fuente de la India La Habana",
+    "address": "Extremo sur del Paseo de Martí, junto a Dragones",
+    "area": "centro",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/fuente-de-la-india.jpg",
+    "credit": "https://www.cubatechtravel.com/destination/extrahotel/en/9608/fuente-de-la-india",
+    "text": {
+      "zh": {
+        "name": "印第安少女喷泉",
+        "intro": "在普拉多大道南端看白色雕塑和喷泉下部的海豚。",
+        "tip": "从国会大厦一带步行过来，选临公园的人行道看雕刻。",
+        "highlight": "喷泉上的人物是哈瓦那的寓意形象，基座的海豚让下部也有值得找的细节。",
+        "route": "走到大道南端，先看人物和基座全貌，再从侧面观察海豚。",
+        "photo": "把白色雕像与深色树荫相衬，留出喷泉基座。"
+      },
+      "en": {
+        "name": "Fuente de la India",
+        "intro": "Look for the white figure and dolphins at the south end of the Prado.",
+        "tip": "Walk over from the Capitol and use the pavement by the park to look at the carvings.",
+        "highlight": "The upper figure is an allegory of Havana, and the dolphins reward a closer look at the base.",
+        "route": "Go to the south end of the boulevard, view the full figure and base, then examine the dolphins from the side.",
+        "photo": "Set the pale statue against the shade and keep the fountain base in the frame."
+      },
+      "es": {
+        "name": "Fuente de la India",
+        "intro": "Busca la figura blanca y los delfines en el extremo sur del Prado.",
+        "tip": "Llega a pie desde el Capitolio y mira las tallas desde la acera junto al parque.",
+        "highlight": "La figura superior es una alegoría de La Habana y los delfines añaden detalle a la base.",
+        "route": "Ve al extremo sur del paseo, mira la figura y el pedestal completos y observa los delfines de lado.",
+        "photo": "Contrasta la estatua clara con la sombra sin cortar el pedestal."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "partagas",
+    "mapQuery": "Antigua Fábrica de Tabacos Partagás",
+    "address": "Industria 520, detrás del Capitolio",
+    "area": "centro",
+    "access": "facade",
+    "operator": "",
+    "image": "/nearby-photos/partagas.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Fabrica_Partagas.jpg",
+    "text": {
+      "zh": {
+        "name": "帕塔加斯雪茄厂旧址",
+        "intro": "走到国会大厦背后，看老厂房的招牌和窄街尺度。",
+        "tip": "把这一站当作建筑外观游览。想看卷制工艺，另选开放的工场并核对集合地址。",
+        "highlight": "旧帕塔加斯厂房紧贴街面，外墙的字样比现代商店标志更容易辨认。",
+        "route": "沿 Industria 街走到 520 号对面，先看全立面，再沿街返回国会大厦方向。",
+        "photo": "从公共人行道把厂名和成排窗户放在同一画面。"
+      },
+      "en": {
+        "name": "Former Partagás Cigar Factory",
+        "intro": "Walk behind the Capitol to see the historic factory frontage on a narrow street.",
+        "tip": "Make this an exterior stop. For a cigar-rolling demonstration, choose an open workshop and check its meeting address separately.",
+        "highlight": "The former Partagás building meets the street directly. The façade lettering is the clearest feature to look for.",
+        "route": "Follow Industria to the pavement opposite number 520, view the façade and return in the direction of the Capitol.",
+        "photo": "Include the factory lettering and rows of windows from the public pavement."
+      },
+      "es": {
+        "name": "Antigua Fábrica de Tabacos Partagás",
+        "intro": "Rodea el Capitolio para ver la fachada industrial en una calle estrecha.",
+        "tip": "Haz una parada exterior. Para ver el torcido de tabaco, busca un taller abierto y confirma aparte el punto de encuentro.",
+        "highlight": "El antiguo edificio de Partagás da directamente a la acera y el letrero de la fachada es su detalle más fácil de reconocer.",
+        "route": "Sigue por Industria hasta enfrente del 520, mira toda la fachada y vuelve en dirección al Capitolio.",
+        "photo": "Incluye el nombre de la fábrica y las filas de ventanas desde la acera pública."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "casa-natal-jose-marti",
+    "mapQuery": "Museo Casa Natal de José Martí",
+    "address": "Leonor Pérez 314, antigua calle Paula",
+    "area": "vieja",
+    "access": "venue",
+    "operator": "Oficina del Historiador de la Ciudad de La Habana",
+    "image": "/nearby-photos/casa-natal-jose-marti.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Jose_Marti%27s_birthplace%2C_Havana%2C_Cuba.jpg",
+    "text": {
+      "zh": {
+        "name": "何塞·马蒂故居博物馆",
+        "intro": "到老城南侧的小屋了解马蒂出生地，与革命广场上的纪念馆串联。",
+        "tip": "把此处作为独立的传记参观。预约车辆时说故居和街名，避免被送到纪念馆。",
+        "highlight": "故居保留了住宅的街面尺度，与后来修建的高塔纪念馆形成鲜明对照。",
+        "route": "从 Leonor Pérez 找 314 号门牌，先看临街外观，再循现场指引逛开放展区。",
+        "photo": "在对街拍门牌、窗户和整段矮墙。"
+      },
+      "en": {
+        "name": "José Martí Birthplace Museum",
+        "intro": "Visit the small house in southern Old Havana where Martí was born, then connect it with the memorial at Revolution Square.",
+        "tip": "Give the birthplace a separate stop. Tell your driver the street name to distinguish it from the memorial.",
+        "highlight": "The modest domestic frontage contrasts with the scale of the later memorial tower.",
+        "route": "Find number 314 on Leonor Pérez, look at the street front and then follow the visitor signs to the exhibits.",
+        "photo": "Frame the number, windows and low frontage from the opposite pavement."
+      },
+      "es": {
+        "name": "Museo Casa Natal de José Martí",
+        "intro": "Visita la pequeña casa del sur del casco antiguo donde nació Martí y relaciónala con el memorial de la plaza.",
+        "tip": "Dedica una parada propia a la casa. Da al conductor el nombre de la calle para distinguirla del memorial.",
+        "highlight": "La fachada doméstica y modesta contrasta con la escala de la torre monumental posterior.",
+        "route": "Busca el 314 de Leonor Pérez, mira la fachada y sigue las señales hacia las salas abiertas.",
+        "photo": "Encuadra el número, las ventanas y la fachada baja desde la acera de enfrente."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "almacenes-san-jose",
+    "mapQuery": "Centro Cultural Antiguos Almacenes San José",
+    "address": "Desamparados, barrio San Isidro",
+    "area": "vieja",
+    "access": "business",
+    "operator": "Fondo Cubano de Bienes Culturales",
+    "image": "/nearby-photos/almacenes-san-jose.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Feria_Artesanal_de_San_Jos%C3%A9._Habana_Vieja%2C_La_Habana%2C_Cuba._Agosto_de_2016_09.jpg",
+    "text": {
+      "zh": {
+        "name": "圣何塞仓库手工艺市场",
+        "intro": "在港边旧仓库里看木作、画作与手工艺摊位。",
+        "tip": "先逛一圈再挑物件，付款前问清价格和包装。",
+        "highlight": "仓库的开阔屋架留下港口空间的尺度，现在的摊位让它成为可慢逛的手工艺场所。",
+        "route": "从 Desamparados 进场，先走主通道，再回到中意的摊位。",
+        "photo": "从入口拍仓库与港边街道，在摊位前先问摊主能否拍摄。"
+      },
+      "en": {
+        "name": "Almacenes San José Craft Market",
+        "intro": "Browse woodwork, paintings and craft stalls in a former warehouse by the port.",
+        "tip": "Take a lap before choosing. Ask about the price and packaging before paying.",
+        "highlight": "The broad roof structure still shows the scale of the old port warehouse above its present-day craft stalls.",
+        "route": "Enter from Desamparados, follow the main aisle and return to the stalls that caught your eye.",
+        "photo": "Photograph the warehouse from the entrance and ask stallholders before photographing their displays."
+      },
+      "es": {
+        "name": "Feria artesanal de Almacenes San José",
+        "intro": "Revisa piezas de madera, pinturas y artesanía en un antiguo almacén portuario.",
+        "tip": "Da una vuelta antes de elegir. Pregunta el precio y el embalaje antes de pagar.",
+        "highlight": "La cubierta amplia conserva la escala portuaria encima de los puestos de artesanía actuales.",
+        "route": "Entra por Desamparados, recorre el pasillo central y vuelve a los puestos que te interesen.",
+        "photo": "Fotografía el almacén desde la entrada y pide permiso antes de hacer fotos a los puestos."
+      }
+    },
+    "archivePhoto": false
+  },
+  {
+    "slug": "calle-obispo",
+    "mapQuery": "Calle Obispo La Habana",
+    "address": "Calle Obispo, entre Monserrate y Plaza de Armas",
+    "area": "vieja",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/calle-obispo.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Calle_Obispo._Habana_Vieja%2C_La_Habana%2C_Cuba._Agosto_de_2016_03.jpg",
+    "text": {
+      "zh": {
+        "name": "奥比斯波街",
+        "intro": "沿老城的步行街从公园走到武器广场，看店招、阳台和街口景色。",
+        "tip": "把它当作老城的步行主线，需要停下来查地图时就走到侧边。",
+        "highlight": "街道窄而连续，交叉街口的光线和向上伸出的阳台让沿路景色不断变化。",
+        "route": "从 Monserrate 一端进入，经过各条横巷一直走到武器广场。",
+        "photo": "站在横街一侧取街巷纵深，等行人走开再拍。"
+      },
+      "en": {
+        "name": "Calle Obispo",
+        "intro": "Follow the old town’s walkable street toward Plaza de Armas, looking at balconies, signs and side streets.",
+        "tip": "Use it as the spine of an old-town walk. Step to the edge to stop and check the map.",
+        "highlight": "The narrow street brings its balconies close, and the light changes at each crossing.",
+        "route": "Enter at Monserrate and continue past the side streets to Plaza de Armas.",
+        "photo": "Frame the view down the street from a crossing and let pedestrians pass before taking the shot."
+      },
+      "es": {
+        "name": "Calle Obispo",
+        "intro": "Sigue la calle peatonal hacia la Plaza de Armas y mira balcones, letreros y bocacalles.",
+        "tip": "Úsala como eje de un paseo por el casco antiguo y apártate para consultar el mapa.",
+        "highlight": "Los balcones se acercan sobre la calle estrecha y la luz cambia en cada cruce.",
+        "route": "Entra desde Monserrate y sigue por las calles transversales hasta la Plaza de Armas.",
+        "photo": "Encuadra la perspectiva desde una bocacalle y deja pasar a los peatones."
+      }
+    },
+    "archivePhoto": false
+  }
+]
