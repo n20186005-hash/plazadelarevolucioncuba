@@ -65,6 +65,18 @@ check('all attraction images exported', places.every(({ image, additionalPhotos 
   [image, ...additionalPhotos.map((photo) => photo.image)].every((path) => existsSync(join(out, path)))));
 check('each attraction has a management or jurisdiction entry', places.every((place) =>
   place.operator || place.heritage || place.jurisdiction));
+const ratings = JSON.parse(readFileSync(join(root, 'src/nearby/ratings.json'), 'utf8'));
+const translatedFields = ['name', 'intro', 'tip', 'highlight', 'history', 'route', 'photo', 'experience', 'onSiteQuestion', 'onSiteAnswer'];
+const han = /\p{Script=Han}/u;
+const escapeHtml = (value) => value.replaceAll('&', '&amp;').replaceAll("'", '&#x27;').replaceAll('"', '&quot;');
+check('all attraction translations contain matching fields in the intended script', places.every(({ text }) =>
+  translatedFields.every((field) => typeof text.zh[field] === 'string' && han.test(text.zh[field]) &&
+    typeof text.en[field] === 'string' && !han.test(text.en[field]) &&
+    typeof text.es[field] === 'string' && !han.test(text.es[field]) && (field === 'name' || text.en[field] !== text.es[field]))));
+check('rating records match unique attraction and place IDs', Object.entries(ratings).every(([slug, rating]) =>
+  places.some((place) => place.slug === slug) && rating.score >= 1 && rating.score <= 5 &&
+  Number.isInteger(rating.count) && rating.count > 0) &&
+  new Set(Object.values(ratings).map((rating) => rating.placeId)).size === Object.keys(ratings).length);
 for (const locale of locales) {
   const home = readFileSync(join(out, `${locale}.html`), 'utf8');
   const index = readFileSync(join(out, locale, 'nearby.html'), 'utf8');
@@ -74,15 +86,16 @@ for (const locale of locales) {
     const file = join(out, path + '.html');
     if (!existsSync(file)) return true;
     const detail = readFileSync(file, 'utf8');
-    return !index.includes(`href="${path}"`) ||
+    const rating = ratings[slug];
+    return !detail.includes(`<html lang="${locale === 'zh' ? 'zh-CN' : locale}"`) ||
+      !translatedFields.every((field) => detail.includes(escapeHtml(text[locale][field]))) ||
+      (rating && !detail.includes(`query_place_id=${rating.placeId}`)) || !index.includes(`href="${path}"`) ||
       !sm.includes(`<loc>${baseUrl}${path}</loc>`) ||
       !detail.includes(`rel="canonical" href="${baseUrl}${path}"`) ||
       !detail.includes(`src="${image}"`) ||
-      !detail.includes(text[locale].name.replaceAll('&', '&amp;')) ||
-      !detail.includes(text[locale].history.replaceAll('&', '&amp;').replaceAll("'", '&#x27;')) ||
       !detail.includes('travelmode=walking') ||
       !detail.includes('https://www.google.com/maps/search/') ||
-      (detail.match(/<summary\b/g) || []).length !== 6 ||
+      (detail.match(/<summary\b/g) || []).length !== 8 ||
       !locales.every((language) => detail.includes(`${baseUrl}/${language}/nearby/${slug}`));
   });
   check(`${locale} attraction routes, links, images, FAQ and metadata`, invalid.length === 0, invalid.map(({ slug }) => slug).join(', '));

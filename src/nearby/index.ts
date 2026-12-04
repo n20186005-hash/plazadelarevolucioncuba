@@ -11,8 +11,9 @@ function mapAddress(place: Place) {
   return [place.mapQuery, place.address, 'La Habana, Cuba'].join(', ');
 }
 
-export function mapLink(place: Place) {
+export function mapLink(place: Place, placeId?: string) {
   const query = new URLSearchParams({ api: '1', query: mapAddress(place) });
+  if (placeId) query.set('query_place_id', placeId);
   return 'https://www.google.com/maps/search/?' + query.toString();
 }
 

@@ -7,6 +7,8 @@ import type { Locale } from '@/i18n/routing';
 import { directionsLink, mapLink, nearbyMetadata, places } from '@/nearby';
 import { copy } from '@/nearby/copy';
 import { visiting } from '@/nearby/visiting';
+import { kinds, visitLabels } from '@/nearby/visit-labels';
+import ratings from '@/nearby/ratings.json';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
 
@@ -38,10 +40,18 @@ export default async function AttractionPage({ params }: Props) {
   const labels = copy[locale];
   const area = labels.areas[place.area as keyof typeof labels.areas];
   const text = place.text[locale];
-  const [access, price] = labels.accessTypes[place.access as keyof typeof labels.accessTypes];
+  const localVisit = visitLabels[locale];
+  const accessType = place.access as keyof typeof labels.accessTypes;
+  const [access, standardPrice] = labels.accessTypes[accessType];
   const details = visiting[slug];
-  const hours = details?.hours?.[locale] ?? access;
+  const hours = details?.hours?.[locale] ?? localVisit.hours[accessType];
+  const price = details?.price?.[locale] ?? standardPrice;
   const map = mapLink(place);
+  const rating = ratings[slug as keyof typeof ratings];
+  const reviewsMap = rating ? mapLink(place, rating.placeId) : map;
+  const ratingLabel = rating && `★ ${rating.score.toFixed(1)} (${new Intl.NumberFormat(locale).format(rating.count)})`;
+  const kind = kinds[place.kind as keyof typeof kinds][locale];
+  const duration = localVisit.minutes(place.duration[0], place.duration[1]);
   const nearby = `/${locale}/nearby`;
   const url = siteConfig.baseUrl + nearby + '/' + slug;
   const related = place.related.flatMap((relatedSlug) => {
@@ -50,12 +60,15 @@ export default async function AttractionPage({ params }: Props) {
   });
   const next = related[0];
   const arrival = labels.streetAccess(place.address);
+  const practicalAnswers = [arrival, text.tip, text.photo, price, related.map((entry) => entry.text[locale].name).join(' · ')];
   const faqs = [
     ...labels.questions.map((question, index) => ({
       question,
-      answer: [arrival, text.tip, text.photo, price, related.map((entry) => entry.text[locale].name).join(' · ')][index],
+      answer: practicalAnswers[index],
     })),
     { question: labels.accessQuestion, answer: text.route },
+    { question: localVisit.durationQuestion, answer: duration + ' · ' + text.experience },
+    { question: text.onSiteQuestion, answer: text.onSiteAnswer },
   ];
   const schema = {
     '@context': 'https://schema.org',
@@ -95,8 +108,9 @@ export default async function AttractionPage({ params }: Props) {
             <p className="mt-3 max-w-3xl text-lg">{text.intro}</p>
             <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm">
               <a href={map} className="underline" target="_blank" rel="noreferrer">{labels.map}</a>
-              <a href="#reviews" className="underline">{labels.reviews}</a>
+              <a href="#reviews" className="underline">{ratingLabel || localVisit.google}</a>
               <a href="#hours" className="underline">{labels.hours}</a>
+              <span>{details?.hours?.[locale] ?? duration}</span>
             </div>
           </div>
         </header>
@@ -110,13 +124,18 @@ export default async function AttractionPage({ params }: Props) {
                   <a href="https://whc.unesco.org/en/list/204/bestpractice/" target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">UNESCO</a>
                 </p>}
                 {place.jurisdiction && <p>{labels.jurisdiction(place.jurisdiction)}</p>}
-                <p>{text.history}</p>
+                <p>{text.intro}</p>
               </div>
             </Section>
+            <Section title={localVisit.introduction}><p>{text.experience}</p></Section>
             <Section title={labels.visit}><p>{text.tip}</p></Section>
             <Section title={labels.about}><p>{text.highlight}</p></Section>
             <Section title={labels.info}>
               <dl className="grid gap-4 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:grid-cols-2">
+                <div><dt className="font-semibold">{localVisit.officialName}</dt><dd>{place.mapQuery}</dd></div>
+                <div><dt className="font-semibold">{localVisit.kind}</dt><dd>{kind}</dd></div>
+                <div><dt className="font-semibold">{localVisit.district}</dt><dd>{area.name}</dd></div>
+                <div><dt className="font-semibold">{localVisit.duration}</dt><dd>{duration}</dd></div>
                 <div><dt className="font-semibold">{labels.address}</dt><dd>{place.address}, La Habana, Cuba</dd></div>
                 <div><dt className="font-semibold">{labels.access}</dt><dd>{access}</dd></div>
                 <div><dt className="font-semibold">{labels.location}</dt><dd>
@@ -136,17 +155,19 @@ export default async function AttractionPage({ params }: Props) {
               <p>{area.travel}</p>
               <a href={directionsLink(place)} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.directions}</a>
             </Section>
+            <Section title={localVisit.discover}><p>{text.history}</p></Section>
             <Section title={labels.route}>
               <ol className="list-decimal space-y-2 pl-6">
                 <li><a href={map} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{place.address}</a></li>
                 <li>{text.route}</li>
                 {next && <li>
-                  <a className="underline text-[var(--accent)]" href={nearby + '/' + next.slug}>{next.text[locale].name}</a>
+                  <a className="underline text-[var(--accent)]" href={nearby + '/' + next.slug}>{localVisit.continue} · {next.text[locale].name}</a>
                   {' · '}
                   <a className="underline text-[var(--accent)]" href={directionsLink(next, place)} target="_blank" rel="noreferrer">{labels.walk}</a>
                 </li>}
               </ol>
             </Section>
+            <Section title={localVisit.notes}><p>{text.onSiteAnswer}</p></Section>
             <Section title={labels.photo}>
               <p>{text.photo}</p>
               {place.archivePhoto && <p className="text-sm text-[var(--text-secondary)]">{labels.archive}</p>}
@@ -165,7 +186,11 @@ export default async function AttractionPage({ params }: Props) {
             <Section title={labels.stay}><p>{area.stay}</p></Section>
             <div id="reviews" className="scroll-mt-24">
               <Section title={labels.reviews}>
-                <a href={map} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.reviewLink}</a>
+                {rating && <p>
+                  <strong className="me-2">{ratingLabel}</strong>
+                  <a href={rating.source} target="_blank" rel="noreferrer" className="text-sm underline text-[var(--accent)]">{localVisit.ratingSnapshot}</a>
+                </p>}
+                <a href={reviewsMap} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.reviewLink}</a>
               </Section>
             </div>
             <Section title={labels.faq}>
@@ -175,6 +200,13 @@ export default async function AttractionPage({ params }: Props) {
                   <p className="mt-2">{answer}</p>
                 </details>
               ))}
+            </Section>
+            <Section title={localVisit.mapSection}>
+              <p>{place.address}, La Habana, Cuba</p>
+              <ul className="flex flex-wrap gap-4">
+                <li><a href={map} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.map}</a></li>
+                <li><a href={directionsLink(place)} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.directions}</a></li>
+              </ul>
             </Section>
             <Section title={labels.more}>
               <ul className="flex flex-wrap gap-4">

@@ -2,10 +2,52 @@ export const cultureGuide = 'https://www.cuba.travel/en/wheretogo/havana/whattod
 
 export const visiting: Record<string, {
   hours?: { zh: string; en: string; es: string };
+  price?: { zh: string; en: string; es: string };
   phone?: string;
   website?: string;
 }> = {
-  'jose-marti-memorial': { phone: '+5378592347', website: cultureGuide },
+  'jose-marti-memorial': {
+    hours: {
+      zh: '室内参观安排在周一至周六。想登塔可先致电问清当日观景台的开放及最后入场时间。',
+      en: 'Plan an indoor visit Monday through Saturday. For the tower, call ahead for lookout access and last admission on the day.',
+      es: 'Organiza la visita interior de lunes a sábado. Para subir a la torre, llama antes y pregunta por el mirador y la última entrada del día.',
+    },
+    price: {
+      zh: '从公共广场看纪念塔与坐像无需购票。室内展厅和登塔在塔基入口办理，先问是分开售票还是有联票。',
+      en: 'The tower and seated statue can be viewed free from the public square. At the tower base, ask whether the galleries and lookout require separate or combined admission.',
+      es: 'Desde la plaza pública se ven gratis la torre y la estatua. En la base de la torre, pregunta si la entrada a las salas y al mirador se vende por separado o en conjunto.',
+    },
+    phone: '+5378592347',
+    website: cultureGuide,
+  },
+  'colon-cemetery': {
+    hours: {
+      zh: '日间参观，建议早上从 Zapata 主门入园。最新游览指南列出的通常时段为每天 08:00–17:00。',
+      en: 'Visit in daylight, preferably in the morning via the Zapata gate. The local visitor guide lists usual hours of 08:00–17:00 daily.',
+      es: 'Visítalo de día, preferiblemente por la mañana desde la entrada de Zapata. La guía local indica un horario habitual de 08:00 a 17:00 todos los días.',
+    },
+    price: {
+      zh: '游客在主门办理入园。导览另计，想找指定墓室或选导览语言，可在购票前询问门口工作人员。',
+      en: 'Arrange visitor admission at the main gate. Guides are priced separately. Ask at the entrance before paying if you want a specific mausoleum or language.',
+      es: 'Gestiona la entrada turística en la puerta principal. La visita guiada se cobra aparte. Antes de pagar, pregunta si buscas un panteón concreto o un idioma determinado.',
+    },
+    website: 'https://www.thehavanaguide.com/es/areas/nuevo-vedado',
+  },
+  'castillo-real-fuerza': {
+    hours: {
+      zh: '古巴旅游局列出的航海博物馆时段为每天 09:00–17:30。计划进馆时可致电询问最后入场。',
+      en: 'Cuba Travel lists the navigation museum from 09:00 to 17:30 daily. Call for last admission if visiting inside.',
+      es: 'Cuba Travel indica horario del Museo de la Navegación de 09:00 a 17:30 todos los días. Llama para consultar el último acceso.',
+    },
+    price: {
+      zh: '从街面看壕沟和城堡外墙无需买票。进航海博物馆，到 O’Reilly 2 的入口按当日票价办理。',
+      en: 'Viewing the moat and outer walls from the street is free. For the navigation museum, check the admission board at O’Reilly 2.',
+      es: 'Ver el foso y los muros exteriores desde la calle es gratis. Para el Museo de la Navegación, consulta el precio en la entrada de O’Reilly 2.',
+    },
+    phone: '+5378616130',
+    website: cultureGuide,
+  },
+  'la-guarida': { phone: '+5378669047', website: 'https://laguaridaodoo.com/en/contactus' },
   'casa-natal-jose-marti': {
     hours: {
       zh: '周二至周六 09:15–17:45，周日 09:15–12:45。节假日出发前可致电馆方。',
@@ -24,8 +66,39 @@ export const visiting: Record<string, {
     phone: '+5378639862',
     website: cultureGuide,
   },
-  'bellas-artes-arte-cubano': { phone: '+5378620140', website: cultureGuide },
-  'basilica-san-francisco': { phone: '+5378629683', website: cultureGuide },
+  'bellas-artes-arte-cubano': {
+    hours: {
+      zh: '古巴艺术馆按本馆当周时段开放。建议在出发前致电 Trocadero 馆舍，询问参观时段和当天开放展厅。',
+      en: 'Hours follow the Cuban Art building’s weekly programme. Call the Trocadero building before visiting to ask about admission times and which galleries are open.',
+      es: 'El horario sigue la programación semanal del Edificio de Arte Cubano. Llama a la sede de Trocadero para preguntar por las horas de entrada y las salas abiertas.',
+    },
+    phone: '+5378620140',
+    website: cultureGuide,
+  },
+  'quinta-de-los-molinos': {
+    hours: {
+      zh: '日间先到 Carlos III 一侧的入口。花园步行、导览和活动各有安排，持活动票按票面时段入场。',
+      en: 'For a daytime visit, start at the Carlos III entrance. Garden walks, tours and special events have their own schedules. Use the time on your event ticket.',
+      es: 'Para una visita diurna, empieza por la entrada de Carlos III. Paseos, visitas guiadas y actividades tienen su propia programación. Para un evento, sigue la hora de tu entrada.',
+    },
+    website: 'https://www.quepasahavana.com/v/quinta-de-los-molinos',
+  },
+  'havana-cathedral': {
+    hours: {
+      zh: '广场外观适合白天游览。进堂请看 Empedrado 正门的时段，礼拜时预留安静通道。',
+      en: 'See the cathedral exterior in daylight. For the interior, check the hours at the Empedrado door and keep the aisle clear during services.',
+      es: 'Recorre el exterior de día. Para entrar, consulta el horario en la puerta de Empedrado y deja libre el paso durante el culto.',
+    },
+  },
+  'basilica-san-francisco': {
+    hours: {
+      zh: '白天可从广场看外观。进馆参观与音乐会各有时间安排，演出按节目单上的入口及开场时间抵达。',
+      en: 'View the exterior from the square by day. Indoor visits and concerts have separate schedules. For a concert, use the entrance and start time on the programme.',
+      es: 'Mira el exterior desde la plaza de día. Las visitas interiores y los conciertos tienen horarios distintos. Para una función, usa el acceso y la hora del programa.',
+    },
+    phone: '+5378629683',
+    website: cultureGuide,
+  },
   'castillo-de-la-punta': { phone: '+5378603195', website: cultureGuide },
   'fabrica-de-arte': { website: 'https://www.fac.cu/' },
 };
