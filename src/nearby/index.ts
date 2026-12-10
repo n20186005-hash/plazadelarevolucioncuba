@@ -17,13 +17,13 @@ export function mapLink(place: Place, placeId?: string) {
   return 'https://www.google.com/maps/search/?' + query.toString();
 }
 
-export function directionsLink(place: Place, from?: Place) {
+export function directionsLink(place: Place, from?: Place, walk = Boolean(from)) {
   const query = new URLSearchParams({
     api: '1',
     origin: from ? mapAddress(from) : 'Plaza de la Revolución, La Habana, Cuba',
     destination: mapAddress(place),
   });
-  if (from) query.set('travelmode', 'walking');
+  if (walk) query.set('travelmode', 'walking');
   return 'https://www.google.com/maps/dir/?' + query.toString();
 }
 

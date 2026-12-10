@@ -6,7 +6,7 @@ import { siteConfig } from '@/config';
 import type { Locale } from '@/i18n/routing';
 import { directionsLink, mapLink, nearbyMetadata, places } from '@/nearby';
 import { copy } from '@/nearby/copy';
-import { visiting } from '@/nearby/visiting';
+import { managementSources, visiting } from '@/nearby/visiting';
 import { kinds, visitLabels } from '@/nearby/visit-labels';
 import ratings from '@/nearby/ratings.json';
 
@@ -46,9 +46,9 @@ export default async function AttractionPage({ params }: Props) {
   const details = visiting[slug];
   const hours = details?.hours?.[locale] ?? localVisit.hours[accessType];
   const price = details?.price?.[locale] ?? standardPrice;
-  const map = mapLink(place);
-  const rating = ratings[slug as keyof typeof ratings];
-  const reviewsMap = rating ? mapLink(place, rating.placeId) : map;
+  const rating = ratings[slug as keyof typeof ratings] as
+    (typeof ratings)[keyof typeof ratings] & { checked?: string } | undefined;
+  const map = mapLink(place, rating?.placeId);
   const ratingLabel = rating && `★ ${rating.score.toFixed(1)} (${new Intl.NumberFormat(locale).format(rating.count)})`;
   const kind = kinds[place.kind as keyof typeof kinds][locale];
   const duration = localVisit.minutes(place.duration[0], place.duration[1]);
@@ -59,7 +59,9 @@ export default async function AttractionPage({ params }: Props) {
     return entry ? [entry] : [];
   });
   const next = related[0];
+  const walkToNext = next && !['fusterlandia', 'acuario-nacional', 'hotel-riviera'].includes(slug);
   const arrival = labels.streetAccess(place.address);
+  const reference = managementSources[slug];
   const practicalAnswers = [arrival, text.tip, text.photo, price, related.map((entry) => entry.text[locale].name).join(' · ')];
   const faqs = [
     ...labels.questions.map((question, index) => ({
@@ -118,7 +120,10 @@ export default async function AttractionPage({ params }: Props) {
           <div className="mx-auto max-w-5xl space-y-9">
             <Section title={labels.aboutPlace(text.name)}>
               <div className="space-y-3 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:p-6">
-                {place.operator && <p className="font-medium">{labels.managedBy(place.operator)}</p>}
+                {place.operator && <p className="font-medium">
+                  {labels.managedBy(place.operator)}
+                  {reference && <> <a href={reference} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{localVisit.source}</a></>}
+                </p>}
                 {place.heritage && <p>
                   {labels.heritageCare}{' '}
                   <a href="https://whc.unesco.org/en/list/204/bestpractice/" target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">UNESCO</a>
@@ -163,7 +168,7 @@ export default async function AttractionPage({ params }: Props) {
                 {next && <li>
                   <a className="underline text-[var(--accent)]" href={nearby + '/' + next.slug}>{localVisit.continue} · {next.text[locale].name}</a>
                   {' · '}
-                  <a className="underline text-[var(--accent)]" href={directionsLink(next, place)} target="_blank" rel="noreferrer">{labels.walk}</a>
+                  <a className="underline text-[var(--accent)]" href={directionsLink(next, place, walkToNext)} target="_blank" rel="noreferrer">{walkToNext ? labels.walk : localVisit.nextDirections}</a>
                 </li>}
               </ol>
             </Section>
@@ -188,9 +193,9 @@ export default async function AttractionPage({ params }: Props) {
               <Section title={labels.reviews}>
                 {rating && <p>
                   <strong className="me-2">{ratingLabel}</strong>
-                  <a href={rating.source} target="_blank" rel="noreferrer" className="text-sm underline text-[var(--accent)]">{localVisit.ratingSnapshot}</a>
+                  <a href={rating.source} target="_blank" rel="noreferrer" className="text-sm underline text-[var(--accent)]">{localVisit.ratingSnapshot(rating.checked ?? '2026-12-04')}</a>
                 </p>}
-                <a href={reviewsMap} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.reviewLink}</a>
+                <a href={map} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.reviewLink}</a>
               </Section>
             </div>
             <Section title={labels.faq}>

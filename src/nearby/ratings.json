@@ -130,5 +130,82 @@
     "count": 674,
     "placeId": "ChIJ6axzZbp5zYgRId0hEmXInKM",
     "source": "https://wanderlog.com/place/details/114"
+  },
+  "cine-yara": {
+    "score": 4.1,
+    "count": 106,
+    "placeId": "ChIJMQvCS9d5zYgRE5_t1xD5EmU",
+    "source": "https://wanderlog.com/place/details/765022/cine-yara",
+    "checked": "2026-12-10"
+  },
+  "coppelia": {
+    "score": 3.0,
+    "count": 166,
+    "placeId": "ChIJCXeIH5F5zYgR81cVpAjTmLE",
+    "source": "https://wanderlog.com/place/details/4360950/coppelia",
+    "checked": "2026-12-10"
+  },
+  "hotel-habana-libre": {
+    "score": 3.8,
+    "count": 3068,
+    "placeId": "ChIJKyQ2pdB5zYgRvAmshdJHgXs",
+    "source": "https://wanderlog.com/place/details/536201/hotel-habana-libre",
+    "checked": "2026-12-10"
+  },
+  "almacenes-san-jose": {
+    "score": 4.3,
+    "count": 1564,
+    "placeId": "ChIJoesYR6F5zYgR2ZgMCEQLeYA",
+    "source": "https://wanderlog.com/place/details/42552",
+    "checked": "2026-12-10"
+  },
+  "fusterlandia": {
+    "score": 4.6,
+    "count": 952,
+    "placeId": "ChIJzQK8huZzzYgRXlV1k68SIDg",
+    "source": "https://wanderlog.com/place/details/118/fusterlandia",
+    "checked": "2026-12-10"
+  },
+  "floridita": {
+    "score": 4.4,
+    "count": 4056,
+    "placeId": "ChIJ2_Y6oLp5zYgRBTSpWSkfrNE",
+    "source": "https://wanderlog.com/place/details/42122/el-floridita-bar",
+    "checked": "2026-12-10"
+  },
+  "bodeguita": {
+    "score": 4.2,
+    "count": 5178,
+    "placeId": "ChIJvTF_5q55zYgRtR3YnaD_C-s",
+    "source": "https://wanderlog.com/place/details/20801",
+    "checked": "2026-12-10"
+  },
+  "castillo-morro": {
+    "score": 4.6,
+    "count": 2306,
+    "placeId": "ChIJQ-9-Q014zYgRIv8yXljO2Kw",
+    "source": "https://wanderlog.com/place/details/20804/fort-el-morro",
+    "checked": "2026-12-10"
+  },
+  "fortaleza-cabana": {
+    "score": 4.6,
+    "count": 2474,
+    "placeId": "ChIJzW_2bat5zYgRGQwbG9OXGrg",
+    "source": "https://wanderlog.com/place/details/20805",
+    "checked": "2026-12-10"
+  },
+  "museo-ron": {
+    "score": 4.2,
+    "count": 967,
+    "placeId": "ChIJ486Otad5zYgR1gjmuc8S0KY",
+    "source": "https://wanderlog.com/place/details/28124/mus%C3%A9e-du-rhum-havana-club",
+    "checked": "2026-12-10"
+  },
+  "acuario-nacional": {
+    "score": 3.6,
+    "count": 390,
+    "placeId": "ChIJO1LYJdd2zYgRiY4abPCsRhc",
+    "source": "https://wanderlog.com/place/details/554018",
+    "checked": "2026-12-10"
   }
 }

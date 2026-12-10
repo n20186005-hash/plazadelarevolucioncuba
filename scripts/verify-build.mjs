@@ -93,7 +93,7 @@ for (const locale of locales) {
       !sm.includes(`<loc>${baseUrl}${path}</loc>`) ||
       !detail.includes(`rel="canonical" href="${baseUrl}${path}"`) ||
       !detail.includes(`src="${image}"`) ||
-      !detail.includes('travelmode=walking') ||
+      !detail.includes('https://www.google.com/maps/dir/') ||
       !detail.includes('https://www.google.com/maps/search/') ||
       (detail.match(/<summary\b/g) || []).length !== 8 ||
       !locales.every((language) => detail.includes(`${baseUrl}/${language}/nearby/${slug}`));

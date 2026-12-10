@@ -1,5 +1,6 @@
 export const kinds = {
   cemetery: { zh: '历史墓园', en: 'Historic cemetery', es: 'Cementerio histórico' },
+  architecture: { zh: '城市建筑地标', en: 'Architectural landmark', es: 'Referente arquitectónico' },
   campus: { zh: '大学校园', en: 'University campus', es: 'Recinto universitario' },
   garden: { zh: '历史植物园', en: 'Historic botanical garden', es: 'Jardín botánico histórico' },
   memorial: { zh: '纪念建筑', en: 'Memorial', es: 'Monumento conmemorativo' },
@@ -27,12 +28,13 @@ export const kinds = {
 
 export const visitLabels = {
   zh: {
+    source: '资料来源', nextDirections: '查看下一站路线',
     introduction: '探索景点', discover: '发现这里的历史与建筑', notes: '游览须知',
     kind: '景点类型', duration: '建议停留', officialName: '西语地名', district: '游览片区',
     minutes: (low: number, high: number) => `约 ${low}–${high} 分钟`,
     durationQuestion: '第一次来，建议留多少时间？',
     schedule: '参观时段与票务', mapSection: '交通指南与地图', google: 'Google 地图评分',
-    continue: '前往下一站', ratingSnapshot: 'Google 地图评分 · Wanderlog（2026-12-04）',
+    continue: '前往下一站', ratingSnapshot: (date: string) => `Google 地图评分 · Wanderlog（查阅于 ${date}）`,
     hours: {
       public: '公共空间可步行到访。看建筑、雕塑和街景时，建议安排在日间。',
       facade: '临街外观适合日间到访。馆内参观、导览或活动另按场馆安排。',
@@ -42,12 +44,13 @@ export const visitLabels = {
     },
   },
   en: {
+    source: 'Source', nextDirections: 'Get directions to the next stop',
     introduction: 'Explore the site', discover: 'History and architecture', notes: 'Before you go',
     kind: 'Type of attraction', duration: 'Suggested time', officialName: 'Name in Spanish', district: 'Visitor area',
     minutes: (low: number, high: number) => `About ${low}–${high} minutes`,
     durationQuestion: 'How much time should I allow on a first visit?',
     schedule: 'Visitor hours and tickets', mapSection: 'Location and directions', google: 'Google Maps ratings',
-    continue: 'Next stop', ratingSnapshot: 'Google Maps ratings via Wanderlog (4 Dec 2026)',
+    continue: 'Next stop', ratingSnapshot: (date: string) => `Google Maps ratings via Wanderlog (checked ${date})`,
     hours: {
       public: 'You can explore this public space on foot. Daylight works best for architecture, sculpture and streetscapes.',
       facade: 'See the exterior in daylight. The venue sets separate hours for indoor visits, tours and events.',
@@ -57,12 +60,13 @@ export const visitLabels = {
     },
   },
   es: {
+    source: 'Fuente', nextDirections: 'Cómo llegar a la próxima parada',
     introduction: 'Explora el lugar', discover: 'Historia y arquitectura', notes: 'Antes de la visita',
     kind: 'Tipo de lugar', duration: 'Tiempo recomendado', officialName: 'Nombre en español', district: 'Zona de visita',
     minutes: (low: number, high: number) => `Unos ${low}–${high} minutos`,
     durationQuestion: '¿Cuánto tiempo reservo para una primera visita?',
     schedule: 'Horarios de visita y entradas', mapSection: 'Ubicación y cómo llegar', google: 'Valoraciones en Google Maps',
-    continue: 'Próxima parada', ratingSnapshot: 'Valoraciones de Google Maps en Wanderlog (4 dic 2026)',
+    continue: 'Próxima parada', ratingSnapshot: (date: string) => `Valoraciones de Google Maps en Wanderlog (consulta: ${date})`,
     hours: {
       public: 'El espacio público se puede recorrer a pie. La luz del día ayuda a apreciar la arquitectura, la escultura y la calle.',
       facade: 'Visita el exterior de día. Las visitas interiores, los recorridos y los actos tienen su propio horario.',

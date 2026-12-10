@@ -1,5 +1,16 @@
 export const cultureGuide = 'https://www.cuba.travel/en/wheretogo/havana/whattodo/culture';
 
+const theatres = 'https://www.cuba.travel/destinos/lahabana/sobrelahabana/escenariocultural/teatro';
+const factory = 'https://fabricadeartecubano.com/';
+
+export const managementSources: Readonly<Record<string, string>> = {
+  'colon-cemetery': 'https://hypermediamagazine.com/sociedad/estado-del-patrimonio-cementerial-habanero-la-necropolis-de-colon/',
+  'fabrica-arte': factory,
+  'castillo-morro': cultureGuide,
+  'fortaleza-cabana': cultureGuide,
+  'museo-ron': 'https://havana-club.com/es-es/nuestra-historia/',
+};
+
 export const visiting: Record<string, {
   hours?: { zh: string; en: string; es: string };
   price?: { zh: string; en: string; es: string };
@@ -100,5 +111,24 @@ export const visiting: Record<string, {
     website: cultureGuide,
   },
   'castillo-de-la-punta': { phone: '+5378603195', website: cultureGuide },
-  'fabrica-de-arte': { website: 'https://www.fac.cu/' },
+  'teatro-nacional': { phone: '+5378796011', website: theatres },
+  'teatro-mella': { phone: '+5378335651', website: theatres },
+  'teatro-karl-marx': { phone: '+5372030801', website: theatres },
+  'museo-artes-decorativas': { phone: '+5378320924', website: cultureGuide },
+  'museo-napoleonico': { phone: '+5378791412', website: cultureGuide },
+  'museo-humboldt': { phone: '+5378639850', website: cultureGuide },
+  'palacio-segundo-cabo': { phone: '+5378017176', website: cultureGuide },
+  'castillo-morro': { phone: '+5378637941', website: cultureGuide },
+  'fortaleza-cabana': { phone: '+5378637941', website: cultureGuide },
+  'cine-yara': { phone: '+5378329431' },
+  'gran-teatro': { phone: '+5378617391', website: theatres },
+  'fabrica-arte': {
+    hours: {
+      zh: '周五、周六 20:00 开门，至次日 02:00。先看官网当周节目与入场安排。',
+      en: 'Open Friday and Saturday, 8 pm to 2 am the following morning. Check the weekly programme and admission arrangements on the official site.',
+      es: 'Abre viernes y sábados de 20:00 a 02:00 del día siguiente. Consulta la programación semanal y el acceso en la web oficial.',
+    },
+    website: factory,
+  },
+  'museo-ron': { website: 'https://havana-club.com/es-es/nuestra-historia/' },
 };
