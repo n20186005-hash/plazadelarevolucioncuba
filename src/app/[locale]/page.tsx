@@ -1,3 +1,5 @@
+import { places } from '@/nearby';
+import { miramarSlugs } from '@/nearby/miramar';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -185,6 +187,19 @@ export default async function HomePage({
           <div className="mx-auto max-w-5xl">
             <h2 className="text-3xl font-semibold mb-3">{copy[locale as Locale].nearby}</h2>
             <p className="mb-4 text-[var(--text-secondary)]">{copy[locale as Locale].description}</p>
+            <ul className="mb-5 grid gap-3 sm:grid-cols-3">
+              {miramarSlugs.map((slug) => {
+                const place = places.find((item) => item.slug === slug);
+                if (!place) return null;
+                return (
+                  <li key={slug}>
+                    <a href={`/${locale}/nearby/${slug}`} className="block h-full rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-4 font-medium underline text-[var(--accent)]">
+                      {place.text[locale as Locale].name}
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
             <a href={`/${locale}/nearby`} className="underline text-[var(--accent)]">{copy[locale as Locale].title}</a>
           </div>
         </section>

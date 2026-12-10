@@ -1,3 +1,4 @@
+import { miramarGuides } from '@/nearby/miramar';
 import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import Header from '@/components/Header';
@@ -62,6 +63,7 @@ export default async function AttractionPage({ params }: Props) {
   const walkToNext = next && !['fusterlandia', 'acuario-nacional', 'hotel-riviera'].includes(slug);
   const arrival = labels.streetAccess(place.address);
   const reference = managementSources[slug];
+  const miramar = miramarGuides[slug as keyof typeof miramarGuides]?.[locale];
   const practicalAnswers = [arrival, text.tip, text.photo, price, related.map((entry) => entry.text[locale].name).join(' · ')];
   const faqs = [
     ...labels.questions.map((question, index) => ({
@@ -129,7 +131,7 @@ export default async function AttractionPage({ params }: Props) {
                   <a href="https://whc.unesco.org/en/list/204/bestpractice/" target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">UNESCO</a>
                 </p>}
                 {place.jurisdiction && <p>{labels.jurisdiction(place.jurisdiction)}</p>}
-                <p>{text.intro}</p>
+                <p>{miramar?.about ?? text.intro}</p>
               </div>
             </Section>
             <Section title={localVisit.introduction}><p>{text.experience}</p></Section>
@@ -157,7 +159,7 @@ export default async function AttractionPage({ params }: Props) {
             <Section title={labels.price}><p>{price}</p></Section>
             <Section title={labels.transport}>
               <p>{arrival}</p>
-              <p>{area.travel}</p>
+              <p>{miramar?.transport ?? area.travel}</p>
               <a href={directionsLink(place)} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.directions}</a>
             </Section>
             <Section title={localVisit.discover}><p>{text.history}</p></Section>
