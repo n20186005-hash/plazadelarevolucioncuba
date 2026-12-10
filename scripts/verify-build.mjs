@@ -66,6 +66,7 @@ check('all attraction images exported', places.every(({ image, additionalPhotos 
 check('each attraction has a management or jurisdiction entry', places.every((place) =>
   place.operator || place.heritage || place.jurisdiction));
 const ratings = JSON.parse(readFileSync(join(root, 'src/nearby/ratings.json'), 'utf8'));
+const miramarSlugs = new Set(['quinta-avenida-miramar', 'casa-museo-compay-segundo', 'casa-musica-miramar']);
 const translatedFields = ['name', 'intro', 'tip', 'highlight', 'history', 'route', 'photo', 'experience', 'onSiteQuestion', 'onSiteAnswer'];
 const han = /\p{Script=Han}/u;
 const escapeHtml = (value) => value.replaceAll('&', '&amp;').replaceAll("'", '&#x27;').replaceAll('"', '&quot;');
@@ -95,7 +96,7 @@ for (const locale of locales) {
       !detail.includes(`src="${image}"`) ||
       !detail.includes('https://www.google.com/maps/dir/') ||
       !detail.includes('https://www.google.com/maps/search/') ||
-      (detail.match(/<summary\b/g) || []).length !== 8 ||
+      (detail.match(/<summary\b/g) || []).length !== (miramarSlugs.has(slug) ? 11 : 8) ||
       !locales.every((language) => detail.includes(`${baseUrl}/${language}/nearby/${slug}`));
   });
   check(`${locale} attraction routes, links, images, FAQ and metadata`, invalid.length === 0, invalid.map(({ slug }) => slug).join(', '));

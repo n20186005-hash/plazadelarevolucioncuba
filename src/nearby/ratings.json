@@ -207,5 +207,12 @@
     "placeId": "ChIJO1LYJdd2zYgRiY4abPCsRhc",
     "source": "https://wanderlog.com/place/details/554018",
     "checked": "2026-12-10"
+  },
+  "casa-musica-miramar": {
+    "score": 4,
+    "count": 309,
+    "placeId": "ChIJa840kjl3zYgRT1J2dN5y0cw",
+    "source": "https://wanderlog.com/place/details/27643/casa-de-la-m%C3%BAsica-de-miramar",
+    "checked": "2026-12-10"
   }
 }

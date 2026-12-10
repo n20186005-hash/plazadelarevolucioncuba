@@ -28,6 +28,7 @@ export const kinds = {
 
 export const visitLabels = {
   zh: {
+    entrance: '具体入口',
     source: '资料来源', nextDirections: '查看下一站路线',
     introduction: '探索景点', discover: '发现这里的历史与建筑', notes: '游览须知',
     kind: '景点类型', duration: '建议停留', officialName: '西语地名', district: '游览片区',
@@ -44,6 +45,7 @@ export const visitLabels = {
     },
   },
   en: {
+    entrance: 'Arrival point',
     source: 'Source', nextDirections: 'Get directions to the next stop',
     introduction: 'Explore the site', discover: 'History and architecture', notes: 'Before you go',
     kind: 'Type of attraction', duration: 'Suggested time', officialName: 'Name in Spanish', district: 'Visitor area',
@@ -60,6 +62,7 @@ export const visitLabels = {
     },
   },
   es: {
+    entrance: 'Punto de acceso',
     source: 'Fuente', nextDirections: 'Cómo llegar a la próxima parada',
     introduction: 'Explora el lugar', discover: 'Historia y arquitectura', notes: 'Antes de la visita',
     kind: 'Tipo de lugar', duration: 'Tiempo recomendado', officialName: 'Nombre en español', district: 'Zona de visita',

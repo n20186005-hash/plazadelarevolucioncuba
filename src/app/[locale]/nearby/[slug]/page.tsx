@@ -64,7 +64,7 @@ export default async function AttractionPage({ params }: Props) {
   const arrival = labels.streetAccess(place.address);
   const reference = managementSources[slug];
   const miramar = miramarGuides[slug as keyof typeof miramarGuides]?.[locale];
-  const practicalAnswers = [arrival, text.tip, text.photo, price, related.map((entry) => entry.text[locale].name).join(' · ')];
+  const practicalAnswers = [miramar?.transport ?? arrival, text.tip, text.photo, price, related.map((entry) => entry.text[locale].name).join(' · ')];
   const faqs = [
     ...labels.questions.map((question, index) => ({
       question,
@@ -73,6 +73,7 @@ export default async function AttractionPage({ params }: Props) {
     { question: labels.accessQuestion, answer: text.route },
     { question: localVisit.durationQuestion, answer: duration + ' · ' + text.experience },
     { question: text.onSiteQuestion, answer: text.onSiteAnswer },
+    ...(miramar?.faq ?? []),
   ];
   const schema = {
     '@context': 'https://schema.org',
@@ -99,6 +100,23 @@ export default async function AttractionPage({ params }: Props) {
     ],
   };
 
+  const aboutSection = (
+    <Section title={labels.aboutPlace(text.name)}>
+      <div className="space-y-3 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:p-6">
+        {place.operator && <p className="font-medium">
+          {labels.managedBy(place.operator)}
+          {reference && <> <a href={reference} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{localVisit.source}</a></>}
+        </p>}
+        {place.heritage && <p>
+          {labels.heritageCare}{' '}
+          <a href="https://whc.unesco.org/en/list/204/bestpractice/" target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">UNESCO</a>
+        </p>}
+        {place.jurisdiction && <p>{labels.jurisdiction(place.jurisdiction)}</p>}
+        <p>{miramar?.about ?? text.intro}</p>
+      </div>
+    </Section>
+  );
+
   return (
     <>
       <Header solid />
@@ -120,23 +138,11 @@ export default async function AttractionPage({ params }: Props) {
         </header>
         <div className="section-padding">
           <div className="mx-auto max-w-5xl space-y-9">
-            <Section title={labels.aboutPlace(text.name)}>
-              <div className="space-y-3 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:p-6">
-                {place.operator && <p className="font-medium">
-                  {labels.managedBy(place.operator)}
-                  {reference && <> <a href={reference} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{localVisit.source}</a></>}
-                </p>}
-                {place.heritage && <p>
-                  {labels.heritageCare}{' '}
-                  <a href="https://whc.unesco.org/en/list/204/bestpractice/" target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">UNESCO</a>
-                </p>}
-                {place.jurisdiction && <p>{labels.jurisdiction(place.jurisdiction)}</p>}
-                <p>{miramar?.about ?? text.intro}</p>
-              </div>
-            </Section>
+            {!miramar && aboutSection}
             <Section title={localVisit.introduction}><p>{text.experience}</p></Section>
             <Section title={labels.visit}><p>{text.tip}</p></Section>
             <Section title={labels.about}><p>{text.highlight}</p></Section>
+            {miramar && aboutSection}
             <Section title={labels.info}>
               <dl className="grid gap-4 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:grid-cols-2">
                 <div><dt className="font-semibold">{localVisit.officialName}</dt><dd>{place.mapQuery}</dd></div>
@@ -145,6 +151,17 @@ export default async function AttractionPage({ params }: Props) {
                 <div><dt className="font-semibold">{localVisit.duration}</dt><dd>{duration}</dd></div>
                 <div><dt className="font-semibold">{labels.address}</dt><dd>{place.address}, La Habana, Cuba</dd></div>
                 <div><dt className="font-semibold">{labels.access}</dt><dd>{access}</dd></div>
+                {miramar && <>
+                  <div><dt className="font-semibold">{localVisit.entrance}</dt><dd>{miramar.entry}</dd></div>
+                  <div><dt className="font-semibold">{labels.hours}</dt><dd>{hours}</dd></div>
+                  <div><dt className="font-semibold">{labels.price}</dt><dd>{price}</dd></div>
+                  {details?.phone && <div><dt className="font-semibold">{labels.contact}</dt><dd>
+                    <a href={`tel:${details.phone}`} className="underline text-[var(--accent)]">{details.phone}</a>
+                  </dd></div>}
+                  <div><dt className="font-semibold">{labels.reviews}</dt><dd>
+                    <a href="#reviews" className="underline text-[var(--accent)]">{ratingLabel ?? labels.reviewLink}</a>
+                  </dd></div>
+                </>}
                 <div><dt className="font-semibold">{labels.location}</dt><dd>
                   <a href={map} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{place.mapQuery}</a>
                   {place.geo && <span className="block tabular-nums">{place.geo.join(', ')}</span>}
@@ -162,7 +179,10 @@ export default async function AttractionPage({ params }: Props) {
               <p>{miramar?.transport ?? area.travel}</p>
               <a href={directionsLink(place)} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{labels.directions}</a>
             </Section>
-            <Section title={localVisit.discover}><p>{text.history}</p></Section>
+            <Section title={localVisit.discover}>
+              <p>{text.history}</p>
+              {miramar && <p>{miramar.discover}</p>}
+            </Section>
             <Section title={labels.route}>
               <ol className="list-decimal space-y-2 pl-6">
                 <li><a href={map} target="_blank" rel="noreferrer" className="underline text-[var(--accent)]">{place.address}</a></li>
@@ -190,7 +210,7 @@ export default async function AttractionPage({ params }: Props) {
                 </figure>
               ))}
             </Section>}
-            <Section title={labels.stay}><p>{area.stay}</p></Section>
+            <Section title={labels.stay}><p>{miramar?.stay ?? area.stay}</p></Section>
             <div id="reviews" className="scroll-mt-24">
               <Section title={labels.reviews}>
                 {rating && <p>
