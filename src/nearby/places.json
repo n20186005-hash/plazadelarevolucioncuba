@@ -2606,7 +2606,8 @@
     },
     "archivePhoto": false,
     "related": [
-      "acuario-nacional"
+      "acuario-nacional",
+      "quinta-avenida-miramar"
     ],
     "geo": null,
     "heritage": false,
@@ -2850,7 +2851,8 @@
     },
     "archivePhoto": false,
     "related": [
-      "teatro-karl-marx"
+      "teatro-karl-marx",
+      "quinta-avenida-miramar"
     ],
     "geo": null,
     "heritage": false,
@@ -2911,7 +2913,8 @@
     },
     "archivePhoto": false,
     "related": [
-      "acuario-nacional"
+      "acuario-nacional",
+      "casa-museo-compay-segundo"
     ],
     "geo": null,
     "heritage": false,
@@ -4385,6 +4388,189 @@
     "duration": [
       35,
       65
+    ]
+  },
+  {
+    "slug": "quinta-avenida-miramar",
+    "mapQuery": "Quinta Avenida, Miramar",
+    "address": "5ta Avenida y Calle 10, Miramar",
+    "area": "playa",
+    "access": "public",
+    "operator": "",
+    "image": "/nearby-photos/quinta-avenida-miramar.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File:Reloj_quinta_avenida.jpg",
+    "text": {
+      "zh": {
+        "name": "米拉马尔第五大道",
+        "intro": "从 10 街钟楼开始，沿第五大道中央步道看钟楼、绿化带和两侧宅邸。",
+        "tip": "在钟楼附近先走一两个街区，在有路口的位置过街。",
+        "highlight": "钟楼是辨认这段大道的参照，从人行道取纵深，可把绿带和钟楼纳入同一画面。",
+        "route": "在钟楼附近先走一两个街区，在有路口的位置过街。",
+        "photo": "从公共人行道拍摄米拉马尔第五大道入口或街景；遇到排队时在侧面拍。",
+        "history": "钟楼是辨认这段大道的参照，从人行道取纵深，可把绿带和钟楼纳入同一画面。",
+        "experience": "从 10 街钟楼开始，沿第五大道中央步道看钟楼、绿化带和两侧宅邸。",
+        "onSiteQuestion": "钟楼能作为散步起点吗？",
+        "onSiteAnswer": "可以。让司机在 5ta Avenida 与 Calle 10 附近合法停车处下客，再走到中央步道。"
+      },
+      "en": {
+        "name": "Miramar Fifth Avenue",
+        "intro": "Start at the Calle 10 clock tower for a walk along the planted median and a view of Miramar’s houses.",
+        "tip": "Walk a block or two around the clock tower and use intersections to cross the avenue.",
+        "highlight": "The clock tower gives this stretch a clear landmark. Frame it from the public pathway with the planted strip in the foreground.",
+        "route": "Walk a block or two around the clock tower and use intersections to cross the avenue.",
+        "photo": "Photograph Miramar Fifth Avenue from the public pavement and leave the entrance clear.",
+        "history": "The clock tower gives this stretch a clear landmark. Frame it from the public pathway with the planted strip in the foreground.",
+        "experience": "Start at the Calle 10 clock tower for a walk along the planted median and a view of Miramar’s houses.",
+        "onSiteQuestion": "Can I start the walk at the clock tower?",
+        "onSiteAnswer": "Yes. Ask your driver for a legal drop-off near Fifth Avenue and Calle 10, then head to the median walkway."
+      },
+      "es": {
+        "name": "Quinta Avenida de Miramar",
+        "intro": "Empieza en el reloj de la calle 10 y pasea por el separador ajardinado entre las casas de Miramar.",
+        "tip": "Camina una o dos cuadras cerca del reloj y cruza por las intersecciones.",
+        "highlight": "El reloj sirve de referencia en este tramo. Encuádralo desde el paseo con la franja verde en primer plano.",
+        "route": "Camina una o dos cuadras cerca del reloj y cruza por las intersecciones.",
+        "photo": "Fotografía Quinta Avenida de Miramar desde la acera y deja libre el acceso.",
+        "history": "El reloj sirve de referencia en este tramo. Encuádralo desde el paseo con la franja verde en primer plano.",
+        "experience": "Empieza en el reloj de la calle 10 y pasea por el separador ajardinado entre las casas de Miramar.",
+        "onSiteQuestion": "¿Puedo empezar el paseo en el reloj?",
+        "onSiteAnswer": "Sí. Pide que te dejen en un punto permitido cerca de Quinta Avenida y 10 y sigue hasta el paseo central."
+      }
+    },
+    "archivePhoto": true,
+    "related": [
+      "casa-museo-compay-segundo"
+    ],
+    "geo": null,
+    "heritage": false,
+    "jurisdiction": "Playa",
+    "additionalPhotos": [],
+    "kind": "promenade",
+    "duration": [
+      20,
+      45
+    ]
+  },
+  {
+    "slug": "casa-museo-compay-segundo",
+    "mapQuery": "Casa Museo Compay Segundo",
+    "address": "Calle 22 n.º 103, Miramar",
+    "area": "playa",
+    "access": "venue",
+    "operator": "",
+    "image": "/nearby-photos/casa-museo-compay-segundo.webp",
+    "credit": "https://oncubanews.com/canaldigital/galerias/compay-segundo-una-leyenda-de-la-musica-tradicional-cubana/",
+    "text": {
+      "zh": {
+        "name": "孔佩·塞贡多故居博物馆",
+        "intro": "在米拉马尔 22 街 103 号，从乐器、唱片和生活用品认识孔佩·塞贡多。",
+        "tip": "到 22 街逐个核对门牌，找到 103 号后按馆方指引进屋。",
+        "highlight": "博物馆设在音乐家晚年居住的房子里。沿房间看私人用品和乐器，可以把古巴松乐的舞台与他的日常生活联系起来。",
+        "route": "到 22 街逐个核对门牌，找到 103 号后按馆方指引进屋。",
+        "photo": "从公共人行道拍摄孔佩·塞贡多故居博物馆入口或街景；遇到排队时在侧面拍。",
+        "history": "博物馆设在音乐家晚年居住的房子里。沿房间看私人用品和乐器，可以把古巴松乐的舞台与他的日常生活联系起来。",
+        "experience": "在米拉马尔 22 街 103 号，从乐器、唱片和生活用品认识孔佩·塞贡多。",
+        "onSiteQuestion": "哪一条街可以找到正门？",
+        "onSiteAnswer": "按 22 街 103 号找门；到街口后可把西语馆名和门牌一并出示给司机。"
+      },
+      "en": {
+        "name": "Compay Segundo House Museum",
+        "intro": "Find instruments, records and personal objects at Compay Segundo’s former home, 103 Calle 22 in Miramar.",
+        "tip": "Follow the house numbers on Calle 22 to 103 and use the entrance indicated by the museum staff.",
+        "highlight": "The museum occupies a house where the musician spent his later years. His instruments and personal possessions connect the sound of Cuban son with his everyday life.",
+        "route": "Follow the house numbers on Calle 22 to 103 and use the entrance indicated by the museum staff.",
+        "photo": "Photograph Compay Segundo House Museum from the public pavement and leave the entrance clear.",
+        "history": "The museum occupies a house where the musician spent his later years. His instruments and personal possessions connect the sound of Cuban son with his everyday life.",
+        "experience": "Find instruments, records and personal objects at Compay Segundo’s former home, 103 Calle 22 in Miramar.",
+        "onSiteQuestion": "Which street has the entrance?",
+        "onSiteAnswer": "Look for 103 Calle 22. Show the Spanish museum name and house number to your driver."
+      },
+      "es": {
+        "name": "Casa Museo Compay Segundo",
+        "intro": "Descubre instrumentos, discos y objetos personales en la antigua casa de Compay Segundo, en la calle 22 número 103 de Miramar.",
+        "tip": "Sigue la numeración de la calle 22 hasta el 103 y entra por el acceso que indique el personal.",
+        "highlight": "El museo ocupa una vivienda donde el músico pasó sus últimos años. Sus instrumentos y objetos cotidianos acercan el son cubano a la vida privada del artista.",
+        "route": "Sigue la numeración de la calle 22 hasta el 103 y entra por el acceso que indique el personal.",
+        "photo": "Fotografía Casa Museo Compay Segundo desde la acera y deja libre el acceso.",
+        "history": "El museo ocupa una vivienda donde el músico pasó sus últimos años. Sus instrumentos y objetos cotidianos acercan el son cubano a la vida privada del artista.",
+        "experience": "Descubre instrumentos, discos y objetos personales en la antigua casa de Compay Segundo, en la calle 22 número 103 de Miramar.",
+        "onSiteQuestion": "¿En qué calle queda la entrada?",
+        "onSiteAnswer": "Busca el número 103 de la calle 22. Muestra al conductor el nombre del museo y la numeración."
+      }
+    },
+    "archivePhoto": false,
+    "related": [
+      "casa-musica-miramar"
+    ],
+    "geo": null,
+    "heritage": false,
+    "jurisdiction": "Playa",
+    "additionalPhotos": [],
+    "kind": "museum",
+    "duration": [
+      20,
+      45
+    ]
+  },
+  {
+    "slug": "casa-musica-miramar",
+    "mapQuery": "Casa de la Música de Miramar",
+    "address": "Calle 20 n.º 3308 esquina Avenida 35, Miramar",
+    "area": "playa",
+    "access": "event",
+    "operator": "Empresa de Grabaciones y Ediciones Musicales (EGREM)",
+    "image": "/nearby-photos/casa-musica-miramar.webp",
+    "credit": "https://www.tripadvisor.at/Attraction_Review-g147271-d316199-Reviews-Casa_de_la_Musica_de_Miramar-Havana_Ciudad_de_la_Habana_Province_Cuba.html",
+    "text": {
+      "zh": {
+        "name": "米拉马尔音乐之家",
+        "intro": "到 20 街与 35 大道交会处听现场舞曲，按当日节目选午后场或夜场。",
+        "tip": "找写有 Miramar 的场次，再到 20 街 3308 号核对艺人、开场和入场队伍。",
+        "highlight": "场馆由旧会堂改造，主要体验是现场的古巴舞曲。午后场和夜场的演出阵容按节目编排。",
+        "route": "找写有 Miramar 的场次，再到 20 街 3308 号核对艺人、开场和入场队伍。",
+        "photo": "从公共人行道拍摄米拉马尔音乐之家入口或街景；遇到排队时在侧面拍。",
+        "history": "场馆由旧会堂改造，主要体验是现场的古巴舞曲。午后场和夜场的演出阵容按节目编排。",
+        "experience": "到 20 街与 35 大道交会处听现场舞曲，按当日节目选午后场或夜场。",
+        "onSiteQuestion": "预订时怎么避免选错分店？",
+        "onSiteAnswer": "确认票面写的是 Miramar，地址是 Calle 20 与 Avenida 35。"
+      },
+      "en": {
+        "name": "Miramar House of Music",
+        "intro": "Hear live Cuban dance music at Calle 20 and Avenida 35. Choose an afternoon or evening performance from the current programme.",
+        "tip": "Check that the event names Miramar, then go to 3308 Calle 20 for the artist, start time and admission queue.",
+        "highlight": "The venue was adapted from a former assembly hall and centres on live dance music. The programme sets the performers for the afternoon and evening sessions.",
+        "route": "Check that the event names Miramar, then go to 3308 Calle 20 for the artist, start time and admission queue.",
+        "photo": "Photograph Miramar House of Music from the public pavement and leave the entrance clear.",
+        "history": "The venue was adapted from a former assembly hall and centres on live dance music. The programme sets the performers for the afternoon and evening sessions.",
+        "experience": "Hear live Cuban dance music at Calle 20 and Avenida 35. Choose an afternoon or evening performance from the current programme.",
+        "onSiteQuestion": "How do I book the right branch?",
+        "onSiteAnswer": "Check that the ticket says Miramar and gives the corner of Calle 20 and Avenida 35."
+      },
+      "es": {
+        "name": "Casa de la Música de Miramar",
+        "intro": "Escucha música bailable en vivo en 20 y 35. Elige una matiné o una función nocturna según la cartelera del día.",
+        "tip": "Comprueba que la función dice Miramar y ve a calle 20 número 3308 para localizar la entrada y confirmar el artista y la hora.",
+        "highlight": "El local se adaptó a partir de un antiguo salón de reuniones y se dedica a la música bailable en directo. La cartelera indica quién actúa en la matiné y por la noche.",
+        "route": "Comprueba que la función dice Miramar y ve a calle 20 número 3308 para localizar la entrada y confirmar el artista y la hora.",
+        "photo": "Fotografía Casa de la Música de Miramar desde la acera y deja libre el acceso.",
+        "history": "El local se adaptó a partir de un antiguo salón de reuniones y se dedica a la música bailable en directo. La cartelera indica quién actúa en la matiné y por la noche.",
+        "experience": "Escucha música bailable en vivo en 20 y 35. Elige una matiné o una función nocturna según la cartelera del día.",
+        "onSiteQuestion": "¿Cómo compruebo que estoy reservando la sede correcta?",
+        "onSiteAnswer": "Revisa que la entrada indique Miramar y la esquina de calle 20 con avenida 35."
+      }
+    },
+    "archivePhoto": false,
+    "related": [
+      "casa-museo-compay-segundo"
+    ],
+    "geo": null,
+    "heritage": false,
+    "jurisdiction": "Playa",
+    "additionalPhotos": [],
+    "kind": "theatre",
+    "duration": [
+      90,
+      150
     ]
   }
 ]

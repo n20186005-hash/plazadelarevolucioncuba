@@ -3,7 +3,10 @@ export const cultureGuide = 'https://www.cuba.travel/en/wheretogo/havana/whattod
 const theatres = 'https://www.cuba.travel/destinos/lahabana/sobrelahabana/escenariocultural/teatro';
 const factory = 'https://fabricadeartecubano.com/';
 
+const miramarMusicSource = 'https://www.umbrellatravel.com/cuba/attractions?attrId=10775&lang=es';
+
 export const managementSources: Readonly<Record<string, string>> = {
+  'casa-musica-miramar': miramarMusicSource,
   'colon-cemetery': 'https://hypermediamagazine.com/sociedad/estado-del-patrimonio-cementerial-habanero-la-necropolis-de-colon/',
   'fabrica-arte': factory,
   'castillo-morro': cultureGuide,
@@ -119,7 +122,20 @@ export const visiting: Record<string, {
   'museo-humboldt': { phone: '+5378639850', website: cultureGuide },
   'palacio-segundo-cabo': { phone: '+5378017176', website: cultureGuide },
   'castillo-morro': { phone: '+5378637941', website: cultureGuide },
-  'fortaleza-cabana': { phone: '+5378637941', website: cultureGuide },
+  "fortaleza-cabana": {
+    "hours": {
+      "zh": "晚间鸣炮通常在 21:00。直接到 La Cabaña 堡门，提前问当天入场时间。",
+      "en": "The cannon ceremony is normally at 9 pm. Use the La Cabaña gate and confirm evening admission in advance.",
+      "es": "El cañonazo suele ser a las 21:00. Ve a la puerta de La Cabaña y confirma antes el acceso nocturno."
+    },
+    "price": {
+      "zh": "在堡门售票处确认当天白天参观和晚间鸣炮的票种。",
+      "en": "Ask at the fortress gate about daytime and evening ceremony tickets.",
+      "es": "Pregunta en la taquilla por las entradas de día y las del cañonazo."
+    },
+    "website": "https://www.visitarcuba.org/parque-historico-militar-morro-cabana",
+    "phone": "+5378637941"
+  },
   'cine-yara': { phone: '+5378329431' },
   'gran-teatro': { phone: '+5378617391', website: theatres },
   'fabrica-arte': {
@@ -131,4 +147,58 @@ export const visiting: Record<string, {
     website: factory,
   },
   'museo-ron': { website: 'https://havana-club.com/es-es/nuestra-historia/' },
+  "quinta-avenida-miramar": {
+    "hours": {
+      "zh": "白天适合看建筑和绿带。",
+      "en": "Daylight is best for seeing the buildings and the planted median.",
+      "es": "La luz del día ayuda a apreciar los edificios y la franja ajardinada."
+    },
+    "price": {
+      "zh": "公共步道免费。",
+      "en": "The public walkway is free.",
+      "es": "El paseo público es gratuito."
+    },
+    "website": "https://www.cuba.travel/destinos/lahabana/quehacer/ciudad"
+  },
+  "casa-museo-compay-segundo": {
+    "hours": {
+      "zh": "旅行指南列出周一至周五 10:00–15:00。建议先致电确认当日接待。",
+      "en": "The visitor guide lists Monday to Friday, 10 am to 3 pm. Call ahead to confirm access for the day.",
+      "es": "La guía turística indica de lunes a viernes de 10:00 a 15:00. Llama para confirmar la atención del día."
+    },
+    "price": {
+      "zh": "旅行指南列为免费参观、可自愿捐赠。到访前可致电确认。",
+      "en": "The visitor guide lists free admission with optional donations. Call ahead to confirm.",
+      "es": "La guía turística indica entrada gratuita y donativo voluntario. Puedes confirmarlo por teléfono."
+    },
+    "website": "https://www.petitfute.es/v38682-la-havane/c1173-visites-points-d-interet/c958-musee/642200-casa-museo-compay-segundo.html",
+    "phone": "+5372025922"
+  },
+  "casa-musica-miramar": {
+    "hours": {
+      "zh": "古巴旅游局列出的场次参考为 17:00 和 22:00，具体开场按当天节目。",
+      "en": "Cuba Travel lists reference showtimes of 5 pm and 10 pm. Check the current programme for the actual start.",
+      "es": "Cuba Travel indica como referencia funciones a las 17:00 y 22:00. Consulta la cartelera para el comienzo efectivo."
+    },
+    "price": {
+      "zh": "票价随演出变化。出发前向场馆确认价格与购票方式。",
+      "en": "Admission varies by performance. Confirm price and purchase arrangements with the venue before leaving.",
+      "es": "La entrada varía según la función. Pregunta al local por el importe y la forma de compra antes de salir."
+    },
+    "website": "https://www.cuba.travel/destinos/lahabana/quehacer/cultura",
+    "phone": "+5372040447"
+  },
+  "acuario-nacional": {
+    "hours": {
+      "zh": "在米拉马尔 60 街一带的入口看当日展区、表演时间与最后入场时间。",
+      "en": "Check the open exhibits, showtimes and last admission at the entrance near Calle 60.",
+      "es": "Consulta las áreas abiertas, las funciones y la última admisión en el acceso cercano a la calle 60."
+    },
+    "price": {
+      "zh": "水族馆需购票，入口可确认当日门票含哪些表演。",
+      "en": "Admission is paid. Ask which shows are included that day.",
+      "es": "La entrada es de pago. Pregunta qué funciones incluye ese día."
+    },
+    "website": "https://www.visitarcuba.org/acuario-nacional"
+  },
 };
